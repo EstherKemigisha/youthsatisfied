@@ -7,28 +7,26 @@
       name="description"
       content="YSC is a community of young people influencing and changing the culture for Jesus. Find your people, stories, resources, and your next good read."
     />
-    <meta name="theme-color" content="#f8efdf" />
+    <meta name="theme-color" content="#000000" />
     <title>YSC — Young & on fire for Jesus</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Allura&family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Bebas+Neue&family=Lobster&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
     <script>
       (() => {
         const savedTheme = localStorage.getItem("ysc-theme");
-        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-        document.documentElement.dataset.theme = savedTheme || (prefersDark ? "dark" : "light");
+        document.documentElement.dataset.theme = savedTheme || "dark";
       })();
     </script>
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#" aria-label="YSC — Youth Satisfied in Christ home">
+    <div class="site-header">
+      <a class="brand" href="#home" aria-label="YSC — Youth Satisfied in Christ home">
         <span class="brand__seal" aria-hidden="true">YSC</span>
-        <span class="brand__lockup"><span class="brand__name">Youth Satisfied</span><span class="brand__full">IN CHRIST</span></span>
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
@@ -37,9 +35,11 @@
       </button>
 
       <nav class="navigation" id="primary-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="story.html">Our story</a>
         <a href="#community">Our community</a>
-        <a href="#stories">Stories</a>
-        <a href="#give">Give back</a>
+        <a href="interviews.html">Stories</a>
+        <a href="essentials.html">Essentials</a>
         <a href="#book-club">Book club</a>
       </nav>
 
@@ -47,41 +47,79 @@
         <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
           <span class="theme-toggle__icon" aria-hidden="true">☾</span>
         </button>
-        <a class="button button--small button--dark" href="#community">Come as you are <span aria-hidden="true">↗</span></a>
+        <a class="button button--small button--dark" href="#vibe">Get satisfied <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <header class="home-hero" id="home" aria-labelledby="home-hero-title">
+      <div class="home-hero__content">
+        <div class="home-hero__topics" role="img" aria-label="Events, Book club, Fun, Interview, Latest Jams">
+          <span class="home-hero__topic">Events</span>
+          <span class="home-hero__topic">Book club</span>
+          <span class="home-hero__topic">Fun</span>
+          <span class="home-hero__topic">Interview</span>
+          <span class="home-hero__topic">Latest Jams</span>
+        </div>
+        <p class="home-hero__eyebrow">A generation</p>
+        <h1 class="home-hero__headline" id="home-hero-title">
+          <span class="home-hero__satisfied">SATISFIED</span>
+          <span class="home-hero__signature"><span class="home-hero__in">In</span><span class="home-hero__christ">Christ</span></span>
+        </h1>
+        <p class="home-hero__tagline">Influencing &amp; Changing<br />the culture of Christ!</p>
       </div>
     </header>
 
     <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__embers" aria-hidden="true">
-          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      <section class="vibe-section" id="vibe" aria-labelledby="vibe-title">
+        <p class="vibe-eyebrow">About us</p>
+        <h2 id="vibe-title" class="vibe-title"><span>Our Vibe:</span> Faith, Fun, Family</h2>
+        <div class="vibe-card">
+          <img
+            class="vibe-card__image"
+            src="IMG-20260711-WA0031.jpg"
+            alt="YSC friends smiling together outdoors"
+            loading="lazy"
+          />
+          <div class="vibe-card__content">
+            <span class="vibe-card__dots" aria-hidden="true">···</span>
+            <p>Youth Satisfied in Christ started with one question:</p>
+            <p class="vibe-card__question">Why are we young, blessed, but still not happy?</p>
+            <p>We built a safe space where you can be real. No judging. No perfect Christians.</p>
+            <a class="vibe-card__link" href="story.html#story-hero">Read more <span aria-hidden="true">&gt;&gt;&gt;</span></a>
+          </div>
         </div>
-        <div class="hero__content">
-          <p class="hero__eyebrow">YOUTH SATISFIED IN CHRIST</p>
-          <h1 id="hero-title" class="hero__headline">
-            <span class="hero__headline-line">
-              <span class="hero__headline-word hero__headline-word--young">YOUNG.</span>
-              <span class="hero__headline-word hero__headline-word--loud">LOUD.</span>
-            </span>
-            <span class="hero__headline-line hero__headline-line--fire">
-              <span class="hero__headline-word hero__headline-word--on">ON</span>
-              <span class="hero__headline-word hero__headline-word--fire">FIRE</span>
-              <span class="hero__headline-word hero__headline-word--for">FOR</span>
-              <span class="hero__headline-word hero__headline-word--jesus">JESUS.</span>
-            </span>
-          </h1>
-          <p class="hero__description">
-            A community of young people influencing and changing the culture for Jesus.
-            This is where the fam gathers, the culture shifts, and the fire spreads.
+      </section>
+
+      <section class="spotlight section" id="interviews">
+        <div class="spotlight__belief">
+          <span class="section-kicker">WHAT WE BELIEVE IN</span>
+          <h2>Real <em>Talk</em></h2>
+        </div>
+        <div class="spotlight__image">
+          <img
+            src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=85"
+            alt="A joyful crowd gathered at a live music event"
+            loading="lazy"
+          />
+          <div class="spotlight__image-label"><span>YSC IN THE WILD</span><strong>Jesus moves<br />in every crowd.</strong></div>
+          <span class="spotlight__sticker" aria-hidden="true">REAL<br />FAITH<br /><span>✷</span></span>
+        </div>
+        <div class="spotlight__copy">
+          <span class="section-kicker">THE PEOPLE BEHIND THE PRAISE</span>
+          <h2>Big moments.<br /><span>Honest stories.</span></h2>
+          <p>
+            From the front row to the quiet ride home, we’re asking young people what faith looks like
+            when the music fades. Pull up a chair — these stories are for you, too.
           </p>
+          <a class="button button--primary" href="interviews.html">Watch the interviews <span aria-hidden="true">↗</span></a>
+          <div class="mini-stats"><span><strong>REAL</strong> voices</span><span><strong>NO</strong> perfect answers</span><span><strong>ALL</strong> heart</span></div>
         </div>
       </section>
 
       <section class="section community-section" id="community">
         <div class="section-heading">
           <div>
-            <span class="section-kicker">MORE THAN A SUNDAY THING</span>
+            <span class="section-kicker">COMMUNITY</span>
             <h2>Faith is a lot<br />better <span>together.</span></h2>
           </div>
           <p>
@@ -95,160 +133,122 @@
             <div class="offer-card__top"><span class="card-icon" aria-hidden="true">✳</span><span class="card-index">01 / TOGETHER</span></div>
             <h3>Your people.<br />Your place.</h3>
             <p>Find your circle, make new friends, and grow a faith that comes with you everywhere.</p>
-            <a class="card-link" href="#newsletter">Come hang with us <span aria-hidden="true">↗</span></a>
+            <a class="card-link" href="#big-call">Come hang with us <span aria-hidden="true">↗</span></a>
             <span class="card-decoration card-decoration--flower" aria-hidden="true">✿</span>
           </article>
-          <article class="offer-card offer-card--interviews" id="stories">
+          <article class="offer-card offer-card--interviews">
             <div class="offer-card__top"><span class="card-icon" aria-hidden="true">▶</span><span class="card-index">02 / OUT THERE</span></div>
             <h3>Faith in the<br />front row.</h3>
             <p>We hit Christian events and ask the real questions. Catch the moments, music, and stories.</p>
-            <a class="card-link" href="#interviews">Explore interviews <span aria-hidden="true">↗</span></a>
+            <a class="card-link" href="interviews.html">Explore interviews <span aria-hidden="true">↗</span></a>
             <span class="card-decoration card-decoration--star" aria-hidden="true">✦</span>
           </article>
           <article class="offer-card offer-card--giving" id="give">
             <div class="offer-card__top"><span class="card-icon" aria-hidden="true">♡</span><span class="card-index">03 / GIVE BACK</span></div>
             <h3>Love that<br />shows up.</h3>
             <p>Small acts of kindness, everyday essentials, and a community that looks out for one another.</p>
-            <a class="card-link" href="#essentials">See how we give <span aria-hidden="true">↗</span></a>
+            <a class="card-link" href="#giving">See how we give <span aria-hidden="true">↗</span></a>
             <span class="card-decoration card-decoration--heart" aria-hidden="true">♡</span>
           </article>
         </div>
       </section>
 
-      <section class="spotlight section" id="interviews">
-        <div class="spotlight__image">
-          <img
-            src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=85"
-            alt="A joyful crowd gathered at a live music event"
-            loading="lazy"
-          />
-          <div class="spotlight__image-label"><span>YSC IN THE WILD</span><strong>Jesus moves<br />in every crowd.</strong></div>
-          <span class="spotlight__sticker" aria-hidden="true">REAL<br />TALK<br /><span>✷</span></span>
+      <section class="book-club-feature" id="book-club" aria-labelledby="home-book-club-title">
+        <div class="book-club-feature__copy">
+          <span class="section-kicker">READ · REFLECT · LINK UP</span>
+          <h2 id="home-book-club-title">Book Club</h2>
+          <p class="book-club-feature__tagline">Good books. Better conversations.</p>
+          <p>Read at your pace, bring your questions, and find people who want to grow together. The next title and meetup details will be shared when confirmed.</p>
+          <a class="button button--primary" href="book-club.html">Join the book club <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="spotlight__copy">
-          <span class="section-kicker">THE PEOPLE BEHIND THE PRAISE</span>
-          <h2>Big moments.<br /><span>Honest stories.</span></h2>
-          <p>
-            From the front row to the quiet ride home, we’re asking young people what faith looks like
-            when the music fades. Pull up a chair — these stories are for you, too.
-          </p>
-          <a class="button button--primary" href="#interview-cards">Watch the interviews <span aria-hidden="true">↗</span></a>
-          <div class="mini-stats"><span><strong>REAL</strong> voices</span><span><strong>NO</strong> perfect answers</span><span><strong>ALL</strong> heart</span></div>
+        <div class="book-club-feature__art" role="group" aria-label="YSC Book Club reading selections">
+          <div class="book-club-feature__books">
+            <a class="book-club-feature__book" href="https://openlibrary.org/works/OL18613668W/rescued-from-destruction" target="_blank" rel="noopener noreferrer" aria-label="View Rescued from Destruction by Faith A. Oyedepo on Open Library">
+              <img src="https://covers.openlibrary.org/b/id/13288334-L.jpg?default=false" alt="Cover of Rescued from Destruction by Faith A. Oyedepo" loading="lazy" />
+            </a>
+            <a class="book-club-feature__book" href="https://openlibrary.org/works/OL485043W/integrity" target="_blank" rel="noopener noreferrer" aria-label="View Integrity by Charles R. Swindoll on Open Library">
+              <img src="https://covers.openlibrary.org/b/id/9715840-L.jpg?default=false" alt="Cover of Integrity by Charles R. Swindoll" loading="lazy" />
+            </a>
+            <a class="book-club-feature__book" href="https://openlibrary.org/works/OL8469309W" target="_blank" rel="noopener noreferrer" aria-label="View The Purpose-Driven Life by Rick Warren on Open Library">
+              <img src="https://covers.openlibrary.org/b/id/5057338-L.jpg?default=false" alt="Cover of The Purpose-Driven Life by Rick Warren" loading="lazy" />
+            </a>
+            <a class="book-club-feature__book" href="https://openlibrary.org/works/OL15136879W" target="_blank" rel="noopener noreferrer" aria-label="View Crazy Love by Francis Chan on Open Library">
+              <img src="https://covers.openlibrary.org/b/id/6391337-L.jpg?default=false" alt="Cover of Crazy Love by Francis Chan" loading="lazy" />
+            </a>
+            <a class="book-club-feature__book" href="https://openlibrary.org/works/OL71056W" target="_blank" rel="noopener noreferrer" aria-label="View Mere Christianity by C. S. Lewis on Open Library">
+              <img src="https://covers.openlibrary.org/b/id/6538891-L.jpg?default=false" alt="Cover of Mere Christianity by C. S. Lewis" loading="lazy" />
+            </a>
+          </div>
         </div>
       </section>
 
-      <section class="section latest-section" id="interview-cards">
-        <div class="section-heading section-heading--compact">
-          <div><span class="section-kicker">PULL UP A PLAYLIST</span><h2>Fresh from <span>the crowd.</span></h2></div>
-          <a class="text-link text-link--arrow" href="#interview-cards">All interviews <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="story-grid story-grid--interviews">
-          <article class="story-card">
-            <a class="story-card__image story-card__image--coral" href="#newsletter" aria-label="Find your song for the season">
-              <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=750&q=80" alt="Singer sharing a song on stage" loading="lazy" />
-              <span class="video-play" aria-hidden="true">▶</span><span class="story-tag">EVENT MOMENTS</span>
-            </a>
-            <div class="story-card__body"><span class="story-meta">5 MIN WATCH <i>·</i> YSC INTERVIEWS</span><h3>“This song got me through a hard season.”</h3><a class="story-read" href="#newsletter">Hear their story <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="story-card">
-            <a class="story-card__image story-card__image--lilac" href="#newsletter" aria-label="Find out what faith looks like off stage">
-              <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=750&q=80" alt="Friends celebrating together at a concert" loading="lazy" />
-              <span class="video-play" aria-hidden="true">▶</span><span class="story-tag">AFTER THE AMEN</span>
-            </a>
-            <div class="story-card__body"><span class="story-meta">3 MIN WATCH <i>·</i> REAL LIFE</span><h3>What does faith look like off stage?</h3><a class="story-read" href="#newsletter">Hear their story <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="story-card">
-            <a class="story-card__image story-card__image--yellow" href="#newsletter" aria-label="Listen to a conversation about finding your people">
-              <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=750&q=80" alt="Crowd gathered beneath colourful lights at a concert" loading="lazy" />
-              <span class="video-play" aria-hidden="true">▶</span><span class="story-tag">IN THE CROWD</span>
-            </a>
-            <div class="story-card__body"><span class="story-meta">4 MIN WATCH <i>·</i> COMMUNITY</span><h3>We asked: where did you find your people?</h3><a class="story-read" href="#newsletter">Hear their story <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="giving section" id="essentials">
+      <section class="giving section" id="giving" aria-labelledby="giving-title">
         <div class="giving__copy">
           <span class="section-kicker">KINDNESS, WITH A PLAN</span>
-          <h2>A little love<br />goes a <span>long way.</span></h2>
+          <h2 id="giving-title">Fuel the<br /><span>mission.</span></h2>
           <p>
-            Sometimes making someone feel seen starts with the basics. Our essentials drives help put
-            everyday care into the hands of people who need a little extra support.
+            Your generosity helps YSC create welcoming spaces, share everyday essentials, and make room
+            for young people to grow together.
           </p>
-          <a class="button button--light" href="#newsletter">Be part of the good <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="giving__visual" aria-label="A thoughtfully packed box of everyday essentials">
-          <div class="essentials-box">
-            <div class="essentials-box__tape"></div>
-            <div class="essentials-box__content">
-              <span class="box-label">A LITTLE LOVE, PACKED WITH CARE</span>
-              <span class="essentials-item essentials-item--one">care kit <span>♡</span></span>
-              <span class="essentials-item essentials-item--two">daily essentials</span>
-              <span class="essentials-item essentials-item--three">you matter ✦</span>
-            </div>
+        <form class="giving-form" data-giving-form aria-labelledby="giving-form-title">
+          <span class="giving-form__kicker">GIVING OPTIONS</span>
+          <h3 id="giving-form-title">Choose how you’d like to give.</h3>
+          <label for="giving-method">Giving method</label>
+          <select id="giving-method" name="method" data-giving-method required>
+            <option value="mobile">Mobile money</option>
+            <option value="bank">Bank transfer</option>
+            <option value="in-person">In person</option>
+          </select>
+          <div class="giving-form__guidance">
+            <span>HOW TO GIVE</span>
+            <p class="giving-methods__instruction" data-giving-instructions aria-live="polite">Open your mobile-money menu and choose Send Money. Enter the official YSC number provided by the team, verify the recipient name and amount, then confirm and keep your receipt. No number is published here.</p>
           </div>
-          <span class="giving__flower giving__flower--one" aria-hidden="true">✿</span>
-          <span class="giving__flower giving__flower--two" aria-hidden="true">✳</span>
-          <span class="giving__bubble">show<br />someone<br />some love <span>↙</span></span>
-        </div>
-      </section>
-
-      <section class="section journal-section" id="journal">
-        <div class="section-heading section-heading--compact">
-          <div><span class="section-kicker">A LITTLE SOMETHING FOR YOUR SOUL</span><h2>Notes for the <span>in-between.</span></h2></div>
-          <a class="text-link text-link--arrow" href="#journal">Read the journal <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="story-grid">
-          <article class="story-card journal-card">
-            <a class="journal-image journal-image--peach" href="#newsletter" aria-label="Read about faith in ordinary days"><span class="journal-image__shape">✳</span><span>little<br />reminders</span></a>
-            <div class="story-card__body"><span class="story-meta">FAITH &amp; EVERYDAY <i>·</i> 4 MIN READ</span><h3>God is in the ordinary days, too.</h3><a class="story-read" href="#newsletter">Read the story <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="story-card journal-card">
-            <a class="journal-image journal-image--blue" href="#newsletter" aria-label="Read how to start again when life changes"><span class="journal-image__shape">♡</span><span>the<br />reset</span></a>
-            <div class="story-card__body"><span class="story-meta">GROWING UP <i>·</i> 6 MIN READ</span><h3>A gentle reminder: you can start again.</h3><a class="story-read" href="#newsletter">Read the story <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="story-card journal-card">
-            <a class="journal-image journal-image--green" href="#newsletter" aria-label="Read an honest conversation about big questions"><span class="journal-image__shape">✦</span><span>good<br />questions</span></a>
-            <div class="story-card__body"><span class="story-meta">HONEST FAITH <i>·</i> 5 MIN READ</span><h3>You’re allowed to ask the big questions.</h3><a class="story-read" href="#newsletter">Read the story <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="book-club section" id="book-club">
-        <div class="book-club__art" aria-label="A cozy stack of books waiting to be read together">
-          <span class="book-club__spark book-club__spark--one">✦</span>
-          <span class="book book--back"><span>ROOTED &amp; RISING</span></span>
-          <span class="book book--middle"><span>MADE FOR MORE</span></span>
-          <span class="book book--front"><span>THE<br />GOOD<br />READ<br /><small>YSC BOOK CLUB</small></span></span>
-          <span class="book-club__spark book-club__spark--two">✳</span>
-          <span class="book-club__note">good books.<br />better people. <span>↗</span></span>
-        </div>
-        <div class="book-club__copy">
-          <span class="section-kicker">YOUR NEXT CHAPTER STARTS HERE</span>
-          <h2>Read good.<br />Grow <span>together.</span></h2>
-          <p>
-            Thoughtful books, honest conversations, and absolutely zero pressure to finish on time.
-            The YSC Book Club is a comfy little corner for curious minds and open hearts.
-          </p>
-          <div class="book-club__details"><span>✳ Monthly reads</span><span>✳ Come-as-you-are chats</span><span>✳ Good snacks encouraged</span></div>
-          <button class="button button--primary" type="button" data-scroll-to="newsletter">Save me a spot <span aria-hidden="true">↗</span></button>
-          <span class="book-club__handwriting">yes, even if you're a slow reader ✿</span>
-        </div>
-      </section>
-
-      <section class="join-section section" id="newsletter">
-        <span class="join-spark join-spark--one" aria-hidden="true">✳</span>
-        <span class="join-spark join-spark--two" aria-hidden="true">✦</span>
-        <span class="section-kicker">YOUR PEOPLE ARE RIGHT HERE</span>
-        <h2>Come as you are.<br /><span>Leave a little more you.</span></h2>
-        <p>Get the good stuff: new stories, next meet-ups, book-club reads, and kind reminders in your inbox.</p>
-        <form class="signup-form" data-message="You're on the list! Keep an eye on your inbox.">
-          <label class="sr-only" for="email">Your email address</label>
-          <input id="email" name="email" type="email" placeholder="Your email address" autocomplete="email" required />
-          <button class="button button--dark" type="submit">Count me in <span aria-hidden="true">↗</span></button>
+          <button class="giving-form__submit" type="submit">Show instructions <span aria-hidden="true">↗</span></button>
+          <p class="giving-form__message" data-giving-message role="status" aria-live="polite"></p>
+          <p class="giving__note">Before confirming, verify the recipient name shown belongs to YSC. This page does not process payments.</p>
         </form>
-        <p class="form-message" aria-live="polite"></p>
-        <span class="join-note">No spam. Just good news and good people.</span>
+      </section>
+
+      <dialog class="product-dialog" aria-labelledby="product-dialog-title">
+        <button class="product-dialog__close" type="button" data-product-close aria-label="Close product details">×</button>
+        <div class="product-dialog__image-wrap"><img class="product-dialog__image" src="" alt="" /></div>
+        <div class="product-dialog__details">
+          <span class="section-kicker">THE YSC ESSENTIALS</span>
+          <h2 id="product-dialog-title"></h2>
+          <p class="product-dialog__description"></p>
+          <strong class="product-dialog__price"></strong>
+          <span class="product-dialog__status"></span>
+          <fieldset class="product-option">
+            <legend>Pick a color <span data-selected-color></span></legend>
+            <div class="product-option__choices" data-product-colors></div>
+          </fieldset>
+          <fieldset class="product-option">
+            <legend>Choose your fit</legend>
+            <div class="product-option__choices product-option__choices--fit" data-product-fits></div>
+          </fieldset>
+          <fieldset class="product-option">
+            <legend>Choose a size</legend>
+            <div class="product-option__choices product-option__choices--size" data-product-sizes></div>
+          </fieldset>
+          <div class="product-related"><h3>More from this collection</h3><div class="product-related__grid" data-product-related></div></div>
+          <p class="product-dialog__note">Product photos, prices, color previews, and stock are illustrative samples — please confirm final details with YSC.</p>
+        </div>
+      </dialog>
+      <section class="callback-section home-callback" id="big-call" aria-labelledby="callback-title">
+        <span class="callback-section__eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+        <h2 id="callback-title">The Big Call</h2>
+        <p class="callback-section__subtitle">Join the Movement</p>
+        <p class="callback-section__promise">You belong here, you don’t have to have it all figured out</p>
+        <form class="callback-form" data-callback-form aria-labelledby="callback-title">
+          <label class="callback-field"><span class="sr-only">Name</span><input type="text" name="name" autocomplete="name" placeholder="Name" required /></label>
+          <label class="callback-field"><span class="sr-only">Email</span><input type="email" name="email" autocomplete="email" placeholder="Email" required /></label>
+          <label class="callback-field"><span class="sr-only">Message</span><input type="text" name="message" placeholder="Message" required /></label>
+          <label class="callback-field"><span class="sr-only">Phone number</span><input type="tel" name="phone" autocomplete="tel" placeholder="Phone.No" required /></label>
+          <button class="callback-submit" type="submit">You belong here <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="callback-message" data-callback-message aria-live="polite"></p>
+        <p class="callback-note">This form is a preview and isn’t connected to a message service yet.</p>
       </section>
     </main>
 
@@ -259,7 +259,7 @@
           <span class="brand__lockup"><span class="brand__name">Youth Satisfied</span><span class="brand__full">IN CHRIST</span></span>
         </a>
         <p>A community of young people<br />influencing culture for Jesus.</p>
-        <div class="footer__links"><a href="#community">Our community</a><a href="#interviews">Interviews</a><a href="#essentials">Give back</a><a href="#book-club">Book club</a></div>
+        <div class="footer__links"><a href="story.html">Our story</a><a href="#community">Our community</a><a href="interviews.html">Interviews</a><a href="#giving">Fuel the mission</a><a href="essentials.html">Essentials</a><a href="#book-club">Book club</a></div>
         <a class="footer__back-top" href="#" aria-label="Back to top">↑</a>
       </div>
       <div class="footer__bottom"><span>MADE WITH LOVE &amp; A LITTLE EXTRA GRACE ✳</span><span>YSC — YOUTH SATISFIED IN CHRIST</span><span>© <span id="year"></span> YSC</span></div>

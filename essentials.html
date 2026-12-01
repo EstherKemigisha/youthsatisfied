@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore the YSC essentials collection: relaxed, faith-inspired styles and everyday accessories." />
+    <meta name="theme-color" content="#000000" />
+    <title>Essentials — Youth Satisfied in Christ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem("ysc-theme");
+        document.documentElement.dataset.theme = savedTheme || "dark";
+      })();
+    </script>
+  </head>
+  <body class="story-page essentials-page">
+    <header class="story-header">
+      <a class="story-brand" href="index.html" aria-label="YSC home">
+        <span class="story-brand__seal" aria-hidden="true">YSC</span>
+        <span>Youth Satisfied <small>IN CHRIST</small></span>
+      </a>
+      <nav class="story-nav" aria-label="Page navigation">
+        <a href="index.html">Home</a>
+        <a href="#collection">Collection</a>
+        <button class="cart-toggle" type="button" data-cart-open aria-label="View cart, 0 items">Cart <span data-cart-count>0</span></button>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle__icon" aria-hidden="true">☀</span></button>
+        <a class="button button--small story-nav__cta" href="#big-call">Get satisfied <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="essentials-hero" aria-labelledby="essentials-page-title">
+        <div class="essentials-hero__copy">
+          <h1 class="essentials-hero__title" id="essentials-page-title">YSC <span>ESSENTIALS</span></h1>
+          <p class="essentials-hero__tagline">Wear what <em>you believe.</em></p>
+          <p>Everyday pieces made to carry a little encouragement wherever life takes you. Browse the sample collection and ask us about a style.</p>
+          <a class="button button--primary" href="#collection">Explore the collection <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="essentials-hero__image">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Young woman wearing a relaxed streetwear outfit" />
+          <span>FAITH FOR EVERYDAY ✳</span>
+        </div>
+      </section>
+
+      <section class="section essentials-catalog" id="collection" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <div><h2 id="collection-title">Find your <em>everyday.</em></h2></div>
+          <p>Browse each collection, choose a color and size, then add your favorite to the cart. Sample prices and product previews should be confirmed with YSC.</p>
+        </div>
+        <div class="page-filter" role="group" aria-label="Filter essentials">
+          <button type="button" data-essentials-filter="all" aria-pressed="true">All styles</button>
+          <button type="button" data-essentials-filter="tees" aria-pressed="false">T-shirts</button>
+          <button type="button" data-essentials-filter="hoodies" aria-pressed="false">Hoodies</button>
+          <button type="button" data-essentials-filter="accessories" aria-pressed="false">Accessories</button>
+        </div>
+        <p class="page-filter__count" data-essentials-count aria-live="polite">Showing 12 styles</p>
+        <section class="essentials-category" data-essentials-category-section="tees" aria-labelledby="tees-title">
+          <div class="essentials-category__heading"><span>01 / CLOTHING</span><h3 id="tees-title">T-shirts</h3></div>
+          <div class="shop-grid essentials-grid">
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="tees" data-product-id="fire-tee" data-product-name="Young &amp; on fire tee" data-product-price="45000" data-product-description="A relaxed everyday tee for a faith that goes everywhere you do.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Young and on fire tee">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="Young and on fire graphic T-shirt" loading="lazy" />
+                <span class="shop-product__zoom">THE EVERYDAY TEE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Young &amp; on fire tee</h3><span class="shop-product__category">T-SHIRT</span></div><span class="shop-product__price">UGX 45,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Young and on fire tee">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="tees" data-product-id="grace-tee" data-product-name="Grace upon grace tee" data-product-price="45000" data-product-description="A soft staple with a message worth carrying into every room.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Grace upon grace tee">
+                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="Casual T-shirt and streetwear outfit" loading="lazy" />
+                <span class="shop-product__zoom">THE DAILY REMINDER <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Grace upon grace tee</h3><span class="shop-product__category">T-SHIRT</span></div><span class="shop-product__price">UGX 45,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Grace upon grace tee">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="tees" data-product-id="faith-tee" data-product-name="Faith over fear tee" data-product-price="45000" data-product-description="A comfortable reminder to meet the everyday with courage and faith.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Faith over fear tee">
+                <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="Everyday T-shirt styled with casual clothing" loading="lazy" />
+                <span class="shop-product__zoom">FAITH OVER FEAR <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Faith over fear tee</h3><span class="shop-product__category">T-SHIRT</span></div><span class="shop-product__price">UGX 45,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Faith over fear tee">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="tees" data-product-id="purpose-tee" data-product-name="Made for more tee" data-product-price="45000" data-product-description="An easy, relaxed tee celebrating the purpose you carry every day.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Made for more tee">
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="A folded T-shirt ready for everyday wear" loading="lazy" />
+                <span class="shop-product__zoom">MADE FOR MORE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Made for more tee</h3><span class="shop-product__category">T-SHIRT</span></div><span class="shop-product__price">UGX 45,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Made for more tee">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+          </div>
+        </section>
+        <section class="essentials-category" data-essentials-category-section="hoodies" aria-labelledby="hoodies-title">
+          <div class="essentials-category__heading"><span>02 / LAYERS</span><h3 id="hoodies-title">Hoodies</h3></div>
+          <div class="shop-grid essentials-grid">
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="hoodies" data-product-id="faith-hoodie" data-product-name="Walk by faith hoodie" data-product-price="85000" data-product-description="A cozy layer for cool evenings, long journeys, and everyday faith.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Walk by faith hoodie">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="Cozy pullover hoodie" loading="lazy" />
+                <span class="shop-product__zoom">THE COZY ONE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Walk by faith hoodie</h3><span class="shop-product__category">HOODIE</span></div><span class="shop-product__price">UGX 85,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Walk by faith hoodie">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="hoodies" data-product-id="grace-hoodie" data-product-name="Grace in the journey hoodie" data-product-price="85000" data-product-description="A soft, easy layer for every part of the journey.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Grace in the journey hoodie">
+                <img src="https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="A relaxed hoodie outfit" loading="lazy" />
+                <span class="shop-product__zoom">GRACE IN THE JOURNEY <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Grace in the journey hoodie</h3><span class="shop-product__category">HOODIE</span></div><span class="shop-product__price">UGX 85,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Grace in the journey hoodie">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="hoodies" data-product-id="loved-hoodie" data-product-name="Known &amp; loved hoodie" data-product-price="85000" data-product-description="A cozy reminder that you are known, loved, and never walking alone.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Known and loved hoodie">
+                <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="A soft casual sweatshirt in a neutral color" loading="lazy" />
+                <span class="shop-product__zoom">KNOWN &amp; LOVED <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Known &amp; loved hoodie</h3><span class="shop-product__category">HOODIE</span></div><span class="shop-product__price">UGX 85,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Known and loved hoodie">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="hoodies" data-product-id="keep-hoodie" data-product-name="Keep the faith hoodie" data-product-price="85000" data-product-description="A warm, relaxed layer for days when you need a gentle reminder to keep going.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Keep the faith hoodie">
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="A comfortable hoodie for everyday wear" loading="lazy" />
+                <span class="shop-product__zoom">KEEP THE FAITH <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Keep the faith hoodie</h3><span class="shop-product__category">HOODIE</span></div><span class="shop-product__price">UGX 85,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Keep the faith hoodie">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+          </div>
+        </section>
+        <section class="essentials-category" data-essentials-category-section="accessories" aria-labelledby="accessories-title">
+          <div class="essentials-category__heading"><span>03 / EXTRAS</span><h3 id="accessories-title">Accessories</h3></div>
+          <div class="shop-grid essentials-grid">
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="accessories" data-product-id="classic-cap" data-product-name="YSC classic cap" data-product-price="30000" data-product-description="A classic YSC cap for sunny days, event days, and all the days between.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View YSC classic cap">
+                <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="Classic baseball cap" loading="lazy" />
+                <span class="shop-product__zoom">THE GO-ANYWHERE CAP <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>YSC classic cap</h3><span class="shop-product__category">ACCESSORY</span></div><span class="shop-product__price">UGX 30,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop YSC classic cap">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="accessories" data-product-id="daily-cap" data-product-name="Everyday reminder cap" data-product-price="30000" data-product-description="A versatile cap to take your everyday encouragement wherever you go.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Everyday reminder cap">
+                <img src="https://images.unsplash.com/photo-1534215754734-18e55d13e346?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="A casual cap styled for everyday wear" loading="lazy" />
+                <span class="shop-product__zoom">EVERYDAY REMINDER <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Everyday reminder cap</h3><span class="shop-product__category">ACCESSORY</span></div><span class="shop-product__price">UGX 30,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Everyday reminder cap">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="accessories" data-product-id="faith-tote" data-product-name="Faith daily tote" data-product-price="25000" data-product-description="A roomy carryall for your books, essentials, and the plans ahead.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Faith daily tote">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="A reusable canvas tote bag" loading="lazy" />
+                <span class="shop-product__zoom">FAITH DAILY <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Faith daily tote</h3><span class="shop-product__category">ACCESSORY</span></div><span class="shop-product__price">UGX 25,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Faith daily tote">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="shop-product essentials-product" data-essentials-item data-essentials-category="accessories" data-product-id="carry-tote" data-product-name="Carry hope tote" data-product-price="25000" data-product-description="A simple everyday tote for carrying what you need and sharing a little hope.">
+              <button class="shop-product__image" type="button" data-product-open aria-label="View Carry hope tote">
+                <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&amp;fit=crop&amp;w=850&amp;q=85" alt="A casual carry bag with room for daily essentials" loading="lazy" />
+                <span class="shop-product__zoom">CARRY HOPE <span aria-hidden="true">↗</span></span>
+              </button>
+              <div class="shop-product__details"><div><h3>Carry hope tote</h3><span class="shop-product__category">ACCESSORY</span></div><span class="shop-product__price">UGX 25,000</span></div>
+              <button class="shop-product__shop-now" type="button" data-product-open aria-label="Shop Carry hope tote">Shop now <span aria-hidden="true">↗</span></button>
+            </article>
+          </div>
+        </section>
+      </section>
+      <section class="callback-section home-callback" id="big-call" aria-labelledby="callback-title">
+        <span class="callback-section__eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+        <h2 id="callback-title">The Big Call</h2>
+        <p class="callback-section__subtitle">Join the Movement</p>
+        <p class="callback-section__promise">You belong here, you don’t have to have it all figured out</p>
+        <form class="callback-form" data-callback-form aria-labelledby="callback-title">
+          <label class="callback-field"><span class="sr-only">Name</span><input type="text" name="name" autocomplete="name" placeholder="Name" required /></label>
+          <label class="callback-field"><span class="sr-only">Email</span><input type="email" name="email" autocomplete="email" placeholder="Email" required /></label>
+          <label class="callback-field"><span class="sr-only">Message</span><input type="text" name="message" placeholder="Message" required /></label>
+          <label class="callback-field"><span class="sr-only">Phone number</span><input type="tel" name="phone" autocomplete="tel" placeholder="Phone.No" required /></label>
+          <button class="callback-submit" type="submit">You belong here <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="callback-message" data-callback-message aria-live="polite"></p>
+        <p class="callback-note">This form is a preview and isn’t connected to a message service yet.</p>
+      </section>
+    </main>
+    <footer class="story-footer"><a href="index.html">← Back to YSC home</a><span>YSC — YOUTH SATISFIED IN CHRIST</span></footer>
+    <dialog class="product-dialog" data-product-dialog aria-labelledby="product-dialog-title">
+      <button class="product-dialog__close" type="button" data-product-close aria-label="Close product details">×</button>
+      <div class="product-dialog__image-wrap"><img class="product-dialog__image" data-product-dialog-image src="" alt="" /></div>
+      <div class="product-dialog__details">
+        <span class="section-kicker">THE YSC ESSENTIALS</span>
+        <h2 id="product-dialog-title" data-product-dialog-title></h2>
+        <p class="product-dialog__description" data-product-dialog-description></p>
+        <strong class="product-dialog__price" data-product-dialog-price></strong>
+        <fieldset class="product-option">
+          <legend>Choose a color <span data-selected-color></span></legend>
+          <div class="product-option__choices" data-product-colors></div>
+        </fieldset>
+        <fieldset class="product-option">
+          <legend>Choose a fit</legend>
+          <div class="product-option__choices product-option__choices--fit" data-product-fits></div>
+        </fieldset>
+        <fieldset class="product-option">
+          <legend>Choose a size</legend>
+          <div class="product-option__choices product-option__choices--size" data-product-sizes></div>
+        </fieldset>
+        <p class="product-dialog__note">Product photos and prices are sample previews. Confirm final details with YSC.</p>
+        <p class="product-dialog__message" data-product-message role="status" aria-live="polite"></p>
+        <button class="button button--primary product-dialog__add" type="button" data-product-add>Add to cart <span aria-hidden="true">↗</span></button>
+      </div>
+    </dialog>
+    <dialog class="cart-dialog" data-cart-dialog aria-labelledby="cart-dialog-title">
+      <div class="cart-dialog__header">
+        <div><span class="section-kicker">YOUR SELECTION</span><h2 id="cart-dialog-title">Your cart</h2></div>
+        <button class="product-dialog__close" type="button" data-cart-close aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-dialog__items" data-cart-items></div>
+      <div class="cart-dialog__footer">
+        <p><span>Estimated total</span><strong data-cart-total>UGX 0</strong></p>
+        <span>Cart preview only — checkout is not connected yet.</span>
+        <button class="button button--primary cart-dialog__continue" type="button" data-cart-close>Continue shopping</button>
+      </div>
+    </dialog>
+    <script type="module" src="./essentials.ts"></script>
+  </body>
+</html>

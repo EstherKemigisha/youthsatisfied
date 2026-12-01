@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Our story, our people, and a place for you in the Youth Satisfied in Christ community." />
+    <title>Our Story — Youth Satisfied in Christ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Bebas+Neue&family=Lobster&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem("ysc-theme");
+        document.documentElement.dataset.theme = savedTheme || "dark";
+      })();
+    </script>
+  </head>
+  <body class="story-page">
+    <header class="story-header">
+      <a class="story-brand" href="index.html" aria-label="YSC home">
+        <span class="story-brand__seal" aria-hidden="true">YSC</span>
+        <span>Youth Satisfied <small>IN CHRIST</small></span>
+      </a>
+      <nav class="story-nav" aria-label="Story navigation">
+        <a href="index.html">Home</a>
+        <a href="#story-carousel">Our people</a>
+        <a href="#what-we-do">What we do</a>
+        <a href="book-club.html">Book club</a>
+        <a href="#callback">The Big Call</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+          <span class="theme-toggle__icon" aria-hidden="true">☀</span>
+        </button>
+        <a class="button button--small story-nav__cta" href="index.html#vibe">Get satisfied <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="story-hero" id="story-hero" aria-labelledby="story-hero-title">
+        <div class="story-hero__content">
+          <p class="story-hero__eyebrow">A generation</p>
+          <h1 class="story-hero__headline" id="story-hero-title" aria-label="Real faith, real joy, real community">
+            <span class="story-hero__phrase story-hero__phrase--faith" aria-hidden="true"><span>REAL</span><span>FAITH</span></span>
+            <span class="story-hero__phrase story-hero__phrase--joy" aria-hidden="true"><span>REAL</span><span>JOY</span></span>
+            <span class="story-hero__phrase story-hero__phrase--community" aria-hidden="true"><span>REAL</span><span>COMMUNITY</span></span>
+          </h1>
+          <p class="story-hero__tagline">Satisfied in Christ</p>
+        </div>
+        <a class="story-hero__scroll" href="#story-carousel" aria-label="Scroll to our people">
+          <span aria-hidden="true">━━━━</span>
+        </a>
+      </section>
+
+      <section class="story-carousel" id="story-carousel" aria-labelledby="story-carousel-title">
+        <div class="story-carousel__top">
+          <h2 id="story-carousel-title" class="story-carousel__title">What we believe in</h2>
+          <span data-carousel-count aria-live="polite">01 / 07</span>
+        </div>
+        <div class="story-carousel__frame">
+          <div class="story-carousel__track" data-carousel-track tabindex="0" aria-label="Community photos">
+            <figure class="story-carousel__slide">
+              <img src="IMG-20260711-WA0031.jpg" alt="YSC friends smiling together outdoors" />
+              <figcaption>Real people. Real joy. Room for you.</figcaption>
+            </figure>
+            <figure class="story-carousel__slide">
+              <img src="IMG-20260711-WA0025.jpg" alt="YSC friends sharing a moment together" loading="lazy" />
+              <figcaption>There’s a place for you here.</figcaption>
+            </figure>
+            <figure class="story-carousel__slide">
+              <img src="IMG-20260711-WA0027.jpg" alt="Friends celebrating their YSC community" loading="lazy" />
+              <figcaption>Growing in faith, side by side.</figcaption>
+            </figure>
+            <figure class="story-carousel__slide">
+              <img src="IMG-20260711-WA0029.jpg" alt="YSC friends enjoying time together" loading="lazy" />
+              <figcaption>Faith that feels like family.</figcaption>
+            </figure>
+            <figure class="story-carousel__slide">
+              <img src="IMG-20260711-WA0035.jpg" alt="Four friends smiling together at an outdoor gathering" loading="lazy" />
+              <figcaption>Come as you are. Find your people.</figcaption>
+            </figure>
+            <figure class="story-carousel__slide">
+              <img src="IMG-20260711-WA0037.jpg" alt="Two friends sharing a playful moment" loading="lazy" />
+              <figcaption>Good days, shared together.</figcaption>
+            </figure>
+            <figure class="story-carousel__slide">
+              <img src="IMG-20260711-WA0039.jpg" alt="Two YSC friends smiling for a photo" loading="lazy" />
+              <figcaption>A movement built on belonging.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="story-carousel__controls">
+          <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Previous photo">←</button>
+          <div class="carousel-dots" role="group" aria-label="Choose a photo">
+            <button type="button" data-carousel-to="0" aria-label="Show photo 1" aria-current="true"></button>
+            <button type="button" data-carousel-to="1" aria-label="Show photo 2"></button>
+            <button type="button" data-carousel-to="2" aria-label="Show photo 3"></button>
+            <button type="button" data-carousel-to="3" aria-label="Show photo 4"></button>
+            <button type="button" data-carousel-to="4" aria-label="Show photo 5"></button>
+            <button type="button" data-carousel-to="5" aria-label="Show photo 6"></button>
+            <button type="button" data-carousel-to="6" aria-label="Show photo 7"></button>
+          </div>
+          <button class="carousel-arrow" type="button" data-carousel-next aria-label="Next photo">→</button>
+          <button class="carousel-autoplay" type="button" data-carousel-autoplay aria-label="Pause automatic slide rotation">Ⅱ</button>
+        </div>
+      </section>
+
+      <section class="story-what-we-do" id="what-we-do" aria-labelledby="what-we-do-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">SECTION 3 · HOW WE SHOW UP</span>
+            <h2 id="what-we-do-title">What We Do</h2>
+          </div>
+          <p>Faith grows in the ways we gather, learn, serve, and stay connected.</p>
+        </div>
+        <div class="what-we-do-grid">
+          <article class="what-we-do-card">
+            <span class="what-we-do-card__number">01 / TOGETHER</span>
+            <h3>Link-Ups</h3>
+            <p>Worship, games, real talk — every week.</p>
+          </article>
+          <article class="what-we-do-card">
+            <span class="what-we-do-card__number">02 / IN THE WORD</span>
+            <h3>Word &amp; Chill</h3>
+            <p>Bible study, but make it fun.</p>
+          </article>
+          <article class="what-we-do-card">
+            <span class="what-we-do-card__number">03 / OUT IN LOVE</span>
+            <h3>Community Love</h3>
+            <p>We give back, we visit, we show up.</p>
+          </article>
+          <article class="what-we-do-card">
+            <span class="what-we-do-card__number">04 / ALWAYS CONNECTED</span>
+            <h3>Online Fam</h3>
+            <p>Devotionals, TikToks, and a WhatsApp group that actually cares.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="callback-section" id="callback" aria-labelledby="callback-title">
+        <span class="callback-section__eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+        <h2 id="callback-title">The Big Call</h2>
+        <p class="callback-section__subtitle">Join the Movement</p>
+        <p class="callback-section__promise">You belong here, you don’t have to have it all figured out</p>
+        <form class="callback-form" data-callback-form aria-labelledby="callback-title">
+          <label class="callback-field">
+            <span class="sr-only">Name</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Name" required />
+          </label>
+          <label class="callback-field">
+            <span class="sr-only">Email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="Email" required />
+          </label>
+          <label class="callback-field">
+            <span class="sr-only">Message</span>
+            <input type="text" name="message" placeholder="Message" required />
+          </label>
+          <label class="callback-field">
+            <span class="sr-only">Phone number</span>
+            <input type="tel" name="phone" autocomplete="tel" placeholder="Phone.No" required />
+          </label>
+          <button class="callback-submit" type="submit">You belong here <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="callback-message" data-callback-message aria-live="polite"></p>
+        <p class="callback-note">This form is a preview and isn’t connected to a message service yet.</p>
+      </section>
+    </main>
+
+    <footer class="story-footer">
+      <a href="index.html">← Back to YSC home</a>
+      <span>YSC — YOUTH SATISFIED IN CHRIST</span>
+    </footer>
+    <script type="module" src="./story.ts"></script>
+  </body>
+</html>

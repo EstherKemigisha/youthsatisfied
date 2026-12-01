@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Read, reflect, and meet up with the YSC Book Club." />
+    <meta name="theme-color" content="#000000" />
+    <title>Book Club — Youth Satisfied in Christ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem("ysc-theme");
+        document.documentElement.dataset.theme = savedTheme || "dark";
+      })();
+    </script>
+  </head>
+  <body class="story-page book-club-page">
+    <header class="story-header">
+      <a class="story-brand" href="index.html" aria-label="YSC home">
+        <span class="story-brand__seal" aria-hidden="true">YSC</span>
+        <span>Youth Satisfied <small>IN CHRIST</small></span>
+      </a>
+      <nav class="story-nav" aria-label="Page navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#book-club">Book club</a>
+        <a href="#the-rhythm">The rhythm</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle__icon" aria-hidden="true">☀</span></button>
+        <a class="button button--small story-nav__cta" href="#join">Join the book club <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="book-club-hero" aria-labelledby="book-club-title">
+        <div class="book-club-hero__copy">
+          <span class="section-kicker">YSC BOOK CLUB · EVERYONE IS WELCOME</span>
+          <h1 id="book-club-title">Join the<br /><em>Book Club.</em></h1>
+          <p class="book-club-hero__promise">No fee. Just bring your heart.</p>
+          <p>Read together, grow together, and make room for honest conversations about faith and real life.</p>
+          <a class="button button--primary" href="#join">Join a reading <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="book-club-hero__art" role="group" aria-label="Current book-club reading preview">
+          <div class="book-club-current-read">
+            <span class="book-club-current-read__label">THIS MONTH'S READ</span>
+            <a class="book-club-current-read__cover-link" href="https://openlibrary.org/works/OL18613668W/rescued-from-destruction" target="_blank" rel="noopener noreferrer" aria-label="View Rescued from Destruction by Faith A. Oyedepo on Open Library">
+              <img class="book-club-current-read__cover" src="https://covers.openlibrary.org/b/id/13288334-L.jpg?default=false" alt="Cover of Rescued from Destruction by Faith A. Oyedepo" />
+            </a>
+            <span class="book-club-current-read__progress"><span>WEEK 2 / 4</span><span>CHAPTER 2</span></span>
+          </div>
+          <span>YSC BOOK CLUB ✳</span>
+        </div>
+      </section>
+
+      <section class="book-club-join section" id="join" aria-labelledby="book-club-join-title">
+        <div class="book-club-join__copy">
+          <span class="section-kicker">START HERE · NO FEE</span>
+          <h2 id="book-club-join-title">Join a <em>reading.</em></h2>
+          <p>Share your name and email to see the join-request preview. Bring your heart, your curiosity, and your questions. This form is not connected to a mailing list yet.</p>
+        </div>
+        <form class="book-club-form" data-book-club-form>
+          <label><span>Your name</span><input name="name" autocomplete="name" required /></label>
+          <label><span>Email address</span><input name="email" type="email" autocomplete="email" required /></label>
+          <button class="button button--dark" type="submit">Join the reading <span aria-hidden="true">↗</span></button>
+          <p class="book-club-form__message" data-book-club-message aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="section book-club-rhythm" id="the-rhythm" aria-labelledby="book-club-rhythm-title">
+        <div class="section-heading">
+          <div><span class="section-kicker">READ · REFLECT · LINK UP</span><h2 id="book-club-rhythm-title">How to be <em>part.</em></h2></div>
+          <p>Three simple steps to join the YSC Book Club and grow together.</p>
+        </div>
+        <div class="book-club-steps">
+          <article class="book-club-step book-club-step--join">
+            <h3 class="book-club-step__trigger">
+              <span class="book-club-step__number">01</span><span class="book-club-step__title">Join</span>
+            </h3>
+            <div class="book-club-step__details"><p>No fee—just bring your heart. Use the join request above and we’ll share the next reading details with the community.</p></div>
+          </article>
+          <article class="book-club-step book-club-step--read">
+            <h3 class="book-club-step__trigger">
+              <span class="book-club-step__number">02</span><span class="book-club-step__title">Read</span>
+            </h3>
+            <div class="book-club-step__details"><p>Follow the four-week reading plan at your own pace. The current check-in is Week 2, Chapter 2—bring your notes and questions.</p></div>
+          </article>
+          <article class="book-club-step book-club-step--linkup">
+            <h3 class="book-club-step__trigger">
+              <span class="book-club-step__number">03</span><span class="book-club-step__title">Linkup</span>
+            </h3>
+            <div class="book-club-step__details"><p>Join the quarterly Kampala linkup for food, real talk, worship, and prayer. The next date shown is 31 Jan.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section book-club-community" aria-labelledby="book-club-community-title">
+        <div class="section-heading">
+          <div><span class="section-kicker">COMING SOON</span><h2 id="book-club-community-title">Next books.</h2></div>
+          <p>New reading selections are shared with the club as they’re confirmed. Bring a recommendation to the next conversation.</p>
+        </div>
+        <div class="book-club-next-books">
+          <article class="book-club-next-book book-club-next-book--integrity">
+            <span>NEXT READ</span>
+            <a class="book-club-next-book__cover" href="https://openlibrary.org/works/OL485043W/integrity" target="_blank" rel="noopener noreferrer" aria-label="View Integrity by Charles R. Swindoll on Open Library">
+              <img src="https://covers.openlibrary.org/b/id/9715840-L.jpg?default=false" alt="Cover of Integrity by Charles R. Swindoll" loading="lazy" />
+            </a>
+            <h3>Integrity</h3>
+            <span>Coming soon</span>
+          </article>
+          <article class="book-club-next-book book-club-next-book--purpose">
+            <span>NEXT READ</span>
+            <a class="book-club-next-book__cover" href="https://openlibrary.org/works/OL8469309W" target="_blank" rel="noopener noreferrer" aria-label="View The Purpose-Driven Life by Rick Warren on Open Library">
+              <img src="https://covers.openlibrary.org/b/id/5057338-L.jpg?default=false" alt="Cover of The Purpose-Driven Life by Rick Warren" loading="lazy" />
+            </a>
+            <h3>The Purpose-Driven Life</h3>
+            <span>Coming soon</span>
+          </article>
+        </div>
+        <article class="quarterly-linkup">
+          <div>
+            <span class="section-kicker">COMMUNITY · EVERY THREE MONTHS</span>
+            <h3>Quarterly Linkup</h3>
+            <p>One day in person with food, real talk, worship, and prayer. Come ready to connect, reflect, and encourage one another.</p>
+          </div>
+          <div class="quarterly-linkup__details"><strong>31 Jan</strong><span>Kampala</span></div>
+        </article>
+      </section>
+    </main>
+    <footer class="story-footer"><a href="index.html">← Back to YSC home</a><span>YSC — YOUTH SATISFIED IN CHRIST</span></footer>
+    <script type="module" src="./book-club.ts"></script>
+  </body>
+</html>
