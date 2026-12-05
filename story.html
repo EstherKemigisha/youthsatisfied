@@ -20,36 +20,56 @@
   <body class="story-page">
     <header class="story-header">
       <a class="story-brand" href="index.html" aria-label="YSC home">
-        <span class="story-brand__seal" aria-hidden="true">YSC</span>
-        <span>Youth Satisfied <small>IN CHRIST</small></span>
+        <img class="story-brand__seal theme-aware-logo" src="./ysc-logo-transparent.png" data-logo-dark="./ysc-logo-transparent.png" data-logo-light="./ysc-logo-light.png" alt="" aria-hidden="true" />
       </a>
-      <nav class="story-nav" aria-label="Story navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="story-nav navigation" id="primary-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="#story-carousel">Our people</a>
-        <a href="#what-we-do">What we do</a>
+        <a href="story.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="interviews.html">Faith Talk</a>
+        <a href="essentials.html">Essentials</a>
         <a href="book-club.html">Book club</a>
-        <a href="#callback">The Big Call</a>
         <button class="theme-toggle" type="button" aria-label="Switch to light mode">
           <span class="theme-toggle__icon" aria-hidden="true">☀</span>
+          <span class="theme-toggle__label">Light mode</span>
         </button>
         <a class="button button--small story-nav__cta" href="index.html#vibe">Get satisfied <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
     <main>
-      <section class="story-hero" id="story-hero" aria-labelledby="story-hero-title">
+      <section class="story-hero story-hero--collage" id="story-hero" aria-labelledby="story-hero-title">
         <div class="story-hero__content">
-          <p class="story-hero__eyebrow">A generation</p>
-          <h1 class="story-hero__headline" id="story-hero-title" aria-label="Real faith, real joy, real community">
-            <span class="story-hero__phrase story-hero__phrase--faith" aria-hidden="true"><span>REAL</span><span>FAITH</span></span>
-            <span class="story-hero__phrase story-hero__phrase--joy" aria-hidden="true"><span>REAL</span><span>JOY</span></span>
-            <span class="story-hero__phrase story-hero__phrase--community" aria-hidden="true"><span>REAL</span><span>COMMUNITY</span></span>
+          <p class="story-hero__eyebrow">YSC · ABOUT US</p>
+          <h1 class="story-hero__headline" id="story-hero-title">
+            <span class="story-hero__line">A generation</span>
+            <span class="story-hero__line story-hero__line--accent">satisfied in Christ.</span>
           </h1>
-          <p class="story-hero__tagline">Satisfied in Christ</p>
+          <p class="story-hero__tagline">Young people finding real joy in Jesus — and changing the culture around us through bold faith.</p>
+          <a class="button button--primary story-hero__cta" href="#story-intro">Meet our story <span aria-hidden="true">↓</span></a>
         </div>
-        <a class="story-hero__scroll" href="#story-carousel" aria-label="Scroll to our people">
-          <span aria-hidden="true">━━━━</span>
-        </a>
+      </section>
+
+      <section class="story-manifesto" aria-label="YSC values">
+        <span>REAL FAITH</span><i aria-hidden="true">✳</i><span>REAL COMMUNITY</span><i aria-hidden="true">✳</i><span>REAL JOY</span>
+      </section>
+
+      <section class="story-intro" id="story-intro" aria-labelledby="story-intro-title">
+        <div class="story-intro__image">
+          <img src="images/story-hero-ai-clean.jpg" alt="A group of Black young people sharing a joyful moment together outdoors" loading="lazy" />
+          <span>YSC · A PLACE TO BELONG</span>
+        </div>
+        <div class="story-intro__copy">
+          <span class="section-kicker">OUR STORY · OUR PEOPLE</span>
+          <h2 id="story-intro-title">Faith that feels like <em>family.</em></h2>
+          <p>Youth Satisfied in Christ is a vibrant community of young people passionate about Jesus — influencing and changing the culture around us through worship, fellowship, and bold faith.</p>
+          <p>From hangouts and Bible study to outreaches and events, we create spaces where you can belong, grow, and carry the fire of God into every part of life.</p>
+          <a class="text-link--arrow" href="#what-we-do">See how we show up <span aria-hidden="true">↘</span></a>
+        </div>
       </section>
 
       <section class="story-carousel" id="story-carousel" aria-labelledby="story-carousel-title">
@@ -60,31 +80,31 @@
         <div class="story-carousel__frame">
           <div class="story-carousel__track" data-carousel-track tabindex="0" aria-label="Community photos">
             <figure class="story-carousel__slide">
-              <img src="IMG-20260711-WA0031.jpg" alt="YSC friends smiling together outdoors" />
+              <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="A close-knit group of friends laughing together outside" />
               <figcaption>Real people. Real joy. Room for you.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="IMG-20260711-WA0025.jpg" alt="YSC friends sharing a moment together" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="A crowd sharing a live music moment together" loading="lazy" />
               <figcaption>There’s a place for you here.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="IMG-20260711-WA0027.jpg" alt="Friends celebrating their YSC community" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="A group sharing ideas and building community around a table" loading="lazy" />
               <figcaption>Growing in faith, side by side.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="IMG-20260711-WA0029.jpg" alt="YSC friends enjoying time together" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Friends enjoying a sunny afternoon together outdoors" loading="lazy" />
               <figcaption>Faith that feels like family.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="IMG-20260711-WA0035.jpg" alt="Four friends smiling together at an outdoor gathering" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Friends gathered around a table sharing food and conversation" loading="lazy" />
               <figcaption>Come as you are. Find your people.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="IMG-20260711-WA0037.jpg" alt="Two friends sharing a playful moment" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Students learning and working together in a bright study space" loading="lazy" />
               <figcaption>Good days, shared together.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="IMG-20260711-WA0039.jpg" alt="Two YSC friends smiling for a photo" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Volunteers working together to care for their community" loading="lazy" />
               <figcaption>A movement built on belonging.</figcaption>
             </figure>
           </div>
@@ -115,21 +135,25 @@
         </div>
         <div class="what-we-do-grid">
           <article class="what-we-do-card">
+            <img class="what-we-do-card__image" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="A group of young friends spending time and laughing together" loading="lazy" />
             <span class="what-we-do-card__number">01 / TOGETHER</span>
             <h3>Link-Ups</h3>
             <p>Worship, games, real talk — every week.</p>
           </article>
           <article class="what-we-do-card">
+            <img class="what-we-do-card__image" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="Young people studying together with open books and notebooks" loading="lazy" />
             <span class="what-we-do-card__number">02 / IN THE WORD</span>
             <h3>Word &amp; Chill</h3>
             <p>Bible study, but make it fun.</p>
           </article>
           <article class="what-we-do-card">
+            <img class="what-we-do-card__image" src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="Volunteers serving their community together" loading="lazy" />
             <span class="what-we-do-card__number">03 / OUT IN LOVE</span>
             <h3>Community Love</h3>
             <p>We give back, we visit, we show up.</p>
           </article>
           <article class="what-we-do-card">
+            <img class="what-we-do-card__image" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="Friends staying connected and sharing ideas together" loading="lazy" />
             <span class="what-we-do-card__number">04 / ALWAYS CONNECTED</span>
             <h3>Online Fam</h3>
             <p>Devotionals, TikToks, and a WhatsApp group that actually cares.</p>

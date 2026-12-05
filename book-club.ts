@@ -1,7 +1,9 @@
 import { initializeScrollReveals } from "./scroll-reveal";
+import { initializeSiteNavigation } from "./site-navigation";
 import { initializeThemeToggle } from "./theme";
 
 initializeThemeToggle();
+initializeSiteNavigation();
 initializeScrollReveals();
 
 const form = document.querySelector<HTMLFormElement>("[data-book-club-form]");

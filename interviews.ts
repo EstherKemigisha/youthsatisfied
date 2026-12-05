@@ -1,7 +1,9 @@
 import { initializeScrollReveals } from "./scroll-reveal";
+import { initializeSiteNavigation } from "./site-navigation";
 import { initializeThemeToggle } from "./theme";
 
 initializeThemeToggle();
+initializeSiteNavigation();
 initializeScrollReveals();
 
 const filters = [...document.querySelectorAll<HTMLButtonElement>("[data-interview-filter]")];
@@ -38,19 +40,4 @@ filters.forEach((filter) => {
       count.textContent = `Showing ${visibleStories} ${visibleStories === 1 ? "story" : "stories"}`;
     }
   });
-});
-
-const eventBookingForm = document.querySelector<HTMLFormElement>("[data-event-booking-form]");
-const eventBookingMessage = document.querySelector<HTMLElement>("[data-event-booking-message]");
-if (!eventBookingForm || !eventBookingMessage) {
-  throw new Error("The event booking form is missing its confirmation message.");
-}
-
-eventBookingForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (!eventBookingForm.reportValidity()) return;
-
-  const name = new FormData(eventBookingForm).get("name");
-  const firstName = typeof name === "string" ? name.trim() : "";
-  eventBookingMessage.textContent = `Thanks${firstName ? `, ${firstName}` : ""} — this is a preview; your event request was not sent.`;
 });

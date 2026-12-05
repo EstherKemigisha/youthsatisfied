@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Meet the people, moments, and honest faith stories in the YSC community." />
     <meta name="theme-color" content="#000000" />
-    <title>Interviews — Youth Satisfied in Christ</title>
+    <title>Faith Talk — Youth Satisfied in Christ</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet" />
@@ -20,15 +20,20 @@
   <body class="story-page interviews-page">
     <header class="story-header">
       <a class="story-brand" href="index.html" aria-label="YSC home">
-        <span class="story-brand__seal" aria-hidden="true">YSC</span>
-        <span>Youth Satisfied <small>IN CHRIST</small></span>
+        <img class="story-brand__seal theme-aware-logo" src="./ysc-logo-transparent.png" data-logo-dark="./ysc-logo-transparent.png" data-logo-light="./ysc-logo-light.png" alt="" aria-hidden="true" />
       </a>
-      <nav class="story-nav" aria-label="Page navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="story-nav navigation" id="primary-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="story.html">Our story</a>
-        <a href="#interview-list">Interviews</a>
+        <a href="story.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="interviews.html">Faith Talk</a>
         <a href="essentials.html">Essentials</a>
-        <button class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle__icon" aria-hidden="true">☀</span></button>
+        <a href="book-club.html">Book club</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle__icon" aria-hidden="true">☀</span><span class="theme-toggle__label">Light mode</span></button>
         <a class="button button--small story-nav__cta" href="index.html#big-call">Get satisfied <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
@@ -37,9 +42,9 @@
       <section class="interviews-hero" aria-labelledby="interviews-title">
         <div class="interviews-hero__copy">
           <span class="section-kicker">REAL PEOPLE · HONEST FAITH</span>
-          <h1 id="interviews-title">Stories that stay<br /><em>after the song.</em></h1>
-          <p>Little conversations about big faith, real life, and finding your people. Pull up and get to know the voices in our community.</p>
-          <a class="button button--primary" href="#interview-list">Explore the stories <span aria-hidden="true">↓</span></a>
+          <h1 id="interviews-title">Faith Talk.<br /><em>Real life.</em></h1>
+          <p>Honest conversations about big faith, everyday life, and finding your people. Pull up and get to know the voices in our community.</p>
+          <a class="button button--primary" href="#interview-list">Explore Faith Talk <span aria-hidden="true">↓</span></a>
         </div>
         <div class="interviews-hero__image" aria-hidden="true">
           <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="" />
@@ -50,23 +55,23 @@
       <section class="section interviews-catalog" id="interview-list" aria-labelledby="interview-list-title">
         <div class="section-heading">
           <div><span class="section-kicker">PULL UP A CHAIR</span><h2 id="interview-list-title">The conversations.</h2></div>
-          <p>Explore event moments, everyday faith stories, and playlists from the YSC community.</p>
+          <p>Explore personal faith journeys, everyday stories, and the songs currently on repeat.</p>
         </div>
         <div class="page-filter" role="group" aria-label="Filter interviews">
           <button type="button" data-interview-filter="all" aria-pressed="true">All stories</button>
-          <button type="button" data-interview-filter="events" aria-pressed="false">Event moments</button>
+          <button type="button" data-interview-filter="testimonies" aria-pressed="false">Faith journeys</button>
           <button type="button" data-interview-filter="everyday" aria-pressed="false">Everyday faith</button>
           <button type="button" data-interview-filter="playlists" aria-pressed="false">Playlists</button>
         </div>
-        <p class="page-filter__count" data-interview-count aria-live="polite">Showing 3 stories and 3 playlists</p>
+        <p class="page-filter__count" data-interview-count aria-live="polite">Showing 3 stories and 1 playlist</p>
         <div class="story-grid story-grid--interviews">
-          <article class="story-card interview-card" data-interview-card data-interview-category="events">
+          <article class="story-card interview-card" data-interview-card data-interview-category="testimonies">
             <div class="story-card__image story-card__image--coral">
               <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&amp;fit=crop&amp;w=750&amp;q=80" alt="Singer sharing a song on stage" loading="lazy" />
-              <span class="video-play" aria-hidden="true">▶</span><span class="story-tag">EVENT MOMENTS</span>
+              <span class="video-play" aria-hidden="true">▶</span>              <span class="story-tag">FAITH JOURNEY</span>
             </div>
             <div class="story-card__body">
-              <span class="story-meta">YSC INTERVIEWS · EVENT MOMENTS</span>
+              <span class="story-meta">YSC FAITH TALK · TESTIMONY</span>
               <h3>“This song got me through a hard season.”</h3>
               <details class="interview-story">
                 <summary class="story-read">Read the preview <span aria-hidden="true">↗</span></summary>
@@ -107,69 +112,28 @@
       <section class="section playlist-section" data-playlist-section aria-labelledby="conversation-playlist-title">
         <div class="section-heading">
           <div><span class="section-kicker">PLAYLISTS · MUSIC FOR EVERY MOMENT</span><h2 id="conversation-playlist-title">Pull up a <em>playlist.</em></h2></div>
-          <p>For the gathering, the ride home, and the quiet moments in between. Official playlist links will be added when YSC shares them.</p>
+          <p>Fresh Christian and gospel songs for the gathering, the ride home, and the quiet moments in between.</p>
         </div>
         <div class="playlist-grid">
-          <article class="playlist-card playlist-card--sunrise" data-playlist-card>
-            <span class="playlist-card__index">01 / GATHER</span>
-            <div class="playlist-card__record" aria-hidden="true"></div>
-            <h3>Faith on repeat</h3>
-            <p>Worship and joyful sounds for coming together.</p>
-            <span class="playlist-card__status">Playlist link coming soon</span>
-          </article>
-          <article class="playlist-card playlist-card--afterglow" data-playlist-card>
-            <span class="playlist-card__index">02 / RESET</span>
-            <div class="playlist-card__record" aria-hidden="true"></div>
-            <h3>The ride home</h3>
-            <p>Good songs for carrying the moment into your week.</p>
-            <span class="playlist-card__status">Playlist link coming soon</span>
-          </article>
-          <article class="playlist-card playlist-card--quiet" data-playlist-card>
-            <span class="playlist-card__index">03 / REFLECT</span>
-            <div class="playlist-card__record" aria-hidden="true"></div>
-            <h3>Make a little room</h3>
-            <p>Gentle sounds for reading, prayer, or a pause.</p>
-            <span class="playlist-card__status">Playlist link coming soon</span>
+          <article class="playlist-card playlist-card--sunrise playlist-card--spotify" data-playlist-card>
+            <div class="playlist-card__copy">
+              <span class="playlist-card__index">SPOTIFY · UPDATED BY SPOTIFY</span>
+              <h3>Top Christian &amp; Gospel</h3>
+              <p>A current mix of Christian music from across genres and around the world.</p>
+              <a class="playlist-card__status" href="https://open.spotify.com/playlist/37i9dQZF1DXcb6CQIjdqKy" target="_blank" rel="noopener noreferrer">Open playlist on Spotify <span aria-hidden="true">↗</span></a>
+            </div>
+            <iframe
+              class="playlist-card__embed"
+              title="Spotify Top Christian and Gospel playlist"
+              src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcb6CQIjdqKy?utm_source=generator"
+              width="100%"
+              height="352"
+              loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
           </article>
         </div>
-      </section>
-      <section class="section upcoming-events" id="upcoming-events" aria-labelledby="upcoming-events-title">
-        <div class="section-heading">
-          <div><span class="section-kicker">COME THROUGH · MAKE A MEMORY</span><h2 id="upcoming-events-title">Upcoming <em>events.</em></h2></div>
-          <p>We’re getting the next YSC gathering ready. Check back for confirmed dates and location details.</p>
-        </div>
-        <article class="upcoming-event-card">
-          <div class="upcoming-event-card__art" aria-hidden="true">
-            <span>YSC</span>
-            <strong>UP<br />NEXT</strong>
-            <small>DATE · TBA</small>
-          </div>
-          <div class="upcoming-event-card__details">
-            <span class="section-kicker">NEXT COMMUNITY GATHERING</span>
-            <h3>Good people.<br /><em>Great moments.</em></h3>
-            <p>The next event is in the works. Date and venue will be shared as soon as they’re confirmed.</p>
-            <div class="upcoming-event-card__status"><span>DATE</span><strong>To be announced</strong><span>LOCATION</span><strong>To be announced</strong></div>
-            <a class="button button--primary" href="#book-an-event">Book an event <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      </section>
-      <section class="section event-booking-section" id="book-an-event" aria-labelledby="book-an-event-title">
-        <div class="event-booking-section__copy">
-          <span class="section-kicker">LET’S MAKE SOMETHING GOOD HAPPEN</span>
-          <h2 id="book-an-event-title">Book YSC for <em>your event.</em></h2>
-          <p>Tell us a little about your gathering and we’ll be in touch when booking is connected.</p>
-        </div>
-        <form class="event-booking-form" data-event-booking-form>
-          <label><span>Your name</span><input name="name" autocomplete="name" required /></label>
-          <label><span>Email address</span><input name="email" type="email" autocomplete="email" required /></label>
-          <label><span>Organization or group</span><input name="organization" autocomplete="organization" /></label>
-          <label><span>Event type</span><select name="eventType" required><option value="">Choose an event type</option><option>Church or youth service</option><option>School or community gathering</option><option>Worship night</option><option>Other</option></select></label>
-          <label><span>Preferred date</span><input name="preferredDate" type="date" /></label>
-          <label class="event-booking-form__wide"><span>Tell us about your event</span><textarea name="details" rows="4" required></textarea></label>
-          <button class="button button--primary event-booking-form__wide" type="submit">Send event request <span aria-hidden="true">↗</span></button>
-          <p class="event-booking-form__message event-booking-form__wide" data-event-booking-message role="status" aria-live="polite"></p>
-          <p class="event-booking-form__note event-booking-form__wide">Preview only — this form does not send or save a booking request yet.</p>
-        </form>
       </section>
       <section class="interviews-invite">
         <span class="section-kicker">YOUR STORY BELONGS HERE, TOO</span>

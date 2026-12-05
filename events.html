@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Find your next YSC gathering, explore the events, and book YSC for your event." />
+    <meta name="theme-color" content="#000000" />
+    <title>Events — Youth Satisfied in Christ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem("ysc-theme");
+        document.documentElement.dataset.theme = savedTheme || "dark";
+      })();
+    </script>
+  </head>
+  <body class="story-page events-page">
+    <header class="story-header">
+      <a class="story-brand" href="index.html" aria-label="YSC home">
+        <img class="story-brand__seal theme-aware-logo" src="./ysc-logo-transparent.png" data-logo-dark="./ysc-logo-transparent.png" data-logo-light="./ysc-logo-light.png" alt="" aria-hidden="true" />
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="story-nav navigation" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="story.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="interviews.html">Faith Talk</a>
+        <a href="essentials.html">Essentials</a>
+        <a href="book-club.html">Book club</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-toggle__icon" aria-hidden="true">☀</span><span class="theme-toggle__label">Light mode</span></button>
+        <a class="button button--small story-nav__cta" href="index.html#vibe">Get satisfied <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="events-hero" aria-labelledby="events-title">
+        <div class="events-hero__copy">
+          <span class="section-kicker">COME THROUGH · MAKE A MEMORY</span>
+          <h1 id="events-title">Good people.<br /><em>Real moments.</em></h1>
+          <p>Worship, games, honest conversations, and room to belong. Find the gathering that feels like your kind of room.</p>
+          <button class="button button--primary" type="button" data-booking-open>Book YSC for your event <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="events-hero__aside" aria-hidden="true">
+          <span>YSC / TOGETHER</span>
+          <strong>MAKE<br />ROOM</strong>
+          <span>FAITH · FRIENDSHIP · PURPOSE</span>
+        </div>
+      </section>
+
+      <section class="section events-gallery" id="events" aria-labelledby="events-gallery-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">YOUR NEXT GOOD DAY STARTS HERE</span>
+            <h2 id="events-gallery-title">Find your <em>gathering.</em></h2>
+          </div>
+          <p>Swipe, tap, or let the gallery roll. Choose an event to see what it’s about; dates and venues will be shared when confirmed.</p>
+        </div>
+        <div class="events-carousel">
+          <div class="events-carousel__track" data-event-track tabindex="0" aria-label="YSC event gallery">
+            <button class="event-slide event-slide--link-up" type="button" data-event-slide data-event-id="link-up" data-event-title="YSC Link-Up" data-event-description="Worship, games, real talk, and a chance to meet other young people following Jesus. Come as you are and bring a friend." data-event-date="Date to be announced" data-event-location="Venue to be announced">
+              <img src="IMG-20260711-WA0031.jpg" alt="YSC friends spending time together outdoors" />
+              <span class="event-slide__index">01 / MEET YOUR PEOPLE</span>
+              <span class="event-slide__copy"><strong>YSC Link-Up</strong><span>Good people. A place to belong. <b>See details ↗</b></span></span>
+            </button>
+            <button class="event-slide event-slide--worship" type="button" data-event-slide data-event-id="worship-night" data-event-title="Worship Night" data-event-description="A night for shared worship, prayer, and songs that bring the YSC community together." data-event-date="Date to be announced" data-event-location="Venue to be announced">
+              <img src="IMG-20260711-WA0035.jpg" alt="YSC friends sharing a joyful moment together" loading="lazy" />
+              <span class="event-slide__index">02 / MAKE ROOM FOR PRAISE</span>
+              <span class="event-slide__copy"><strong>Worship Night</strong><span>Come for the songs. Stay for the people. <b>See details ↗</b></span></span>
+            </button>
+            <button class="event-slide event-slide--word" type="button" data-event-slide data-event-id="word-and-chill" data-event-title="Word &amp; Chill" data-event-description="A relaxed space to read Scripture, ask honest questions, and connect over the Word." data-event-date="Date to be announced" data-event-location="Venue to be announced">
+              <img src="IMG-20260711-WA0039.jpg" alt="YSC friends connecting in their community" loading="lazy" />
+              <span class="event-slide__index">03 / IN THE WORD</span>
+              <span class="event-slide__copy"><strong>Word &amp; Chill</strong><span>Bring your questions and your whole self. <b>See details ↗</b></span></span>
+            </button>
+            <button class="event-slide event-slide--community" type="button" data-event-slide data-event-id="community-love" data-event-title="Community Love" data-event-description="A chance to show up for one another through service, visits, and small acts of kindness." data-event-date="Date to be announced" data-event-location="Location to be announced">
+              <img src="IMG-20260711-WA0027.jpg" alt="YSC friends enjoying time together outdoors" loading="lazy" />
+              <span class="event-slide__index">04 / OUT IN LOVE</span>
+              <span class="event-slide__copy"><strong>Community Love</strong><span>Let’s make care something we do. <b>See details ↗</b></span></span>
+            </button>
+          </div>
+          <div class="events-carousel__controls">
+            <button class="carousel-arrow" type="button" data-event-prev aria-label="Previous event">←</button>
+            <div class="carousel-dots" role="group" aria-label="Choose an event">
+              <button type="button" data-event-to="0" aria-label="Show YSC Link-Up" aria-current="true"></button>
+              <button type="button" data-event-to="1" aria-label="Show Worship Night"></button>
+              <button type="button" data-event-to="2" aria-label="Show Word and Chill"></button>
+              <button type="button" data-event-to="3" aria-label="Show Community Love"></button>
+            </div>
+            <button class="carousel-arrow" type="button" data-event-next aria-label="Next event">→</button>
+            <button class="carousel-autoplay" type="button" data-event-autoplay aria-label="Pause automatic event scrolling">Ⅱ</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section events-booking-prompt" aria-labelledby="events-booking-title">
+        <div>
+          <span class="section-kicker">LET’S MAKE SOMETHING GOOD HAPPEN</span>
+          <h2 id="events-booking-title">Book YSC for <em>your event.</em></h2>
+          <p>Invite YSC to your church, school, or community gathering. Share the details and we’ll follow up when booking is connected.</p>
+        </div>
+        <button class="button button--primary" type="button" data-booking-open>Book an event <span aria-hidden="true">↗</span></button>
+      </section>
+    </main>
+
+    <footer class="story-footer"><a href="index.html">← Back to YSC home</a><span>YSC — YOUTH SATISFIED IN CHRIST</span></footer>
+
+    <dialog class="event-detail-dialog" data-event-dialog aria-labelledby="event-detail-title">
+      <button class="product-dialog__close" type="button" data-event-close aria-label="Close event details">×</button>
+      <img class="event-detail-dialog__image" data-event-detail-image src="" alt="" />
+      <div class="event-detail-dialog__copy">
+        <span class="section-kicker" data-event-detail-kicker>YSC GATHERING</span>
+        <h2 id="event-detail-title" data-event-detail-title></h2>
+        <p data-event-detail-description></p>
+        <div class="event-detail-dialog__meta"><span>Date</span><strong data-event-detail-date></strong><span>Location</span><strong data-event-detail-location></strong></div>
+        <button class="button button--primary" type="button" data-book-selected-event>Book this event <span aria-hidden="true">↗</span></button>
+      </div>
+    </dialog>
+
+    <dialog class="event-booking-dialog" data-booking-dialog aria-labelledby="event-booking-title">
+      <button class="product-dialog__close" type="button" data-booking-close aria-label="Close event booking form">×</button>
+      <div class="event-booking-dialog__intro">
+        <span class="section-kicker">LET’S PLAN SOMETHING GOOD</span>
+        <h2 id="event-booking-title">Book YSC for <em>your event.</em></h2>
+        <p>Share a few details so the team knows what you’re planning.</p>
+      </div>
+      <form class="event-booking-form" data-event-booking-form>
+        <label><span>Your name</span><input name="name" autocomplete="name" required /></label>
+        <label><span>Email address</span><input name="email" type="email" autocomplete="email" required /></label>
+        <label><span>Organization or group</span><input name="organization" autocomplete="organization" /></label>
+        <label><span>Event</span>
+          <select name="eventType" data-event-choice required>
+            <option value="">Choose an event</option>
+            <option value="link-up">YSC Link-Up</option>
+            <option value="worship-night">Worship Night</option>
+            <option value="word-and-chill">Word &amp; Chill</option>
+            <option value="community-love">Community Love</option>
+            <option value="other">Other event</option>
+          </select>
+        </label>
+        <label><span>Preferred date</span><input name="preferredDate" type="date" /></label>
+        <label class="event-booking-form__wide"><span>Tell us about your event</span><textarea name="details" rows="4" required></textarea></label>
+        <button class="button button--primary event-booking-form__wide" type="submit">Send event request <span aria-hidden="true">↗</span></button>
+        <p class="event-booking-form__message event-booking-form__wide" data-event-booking-message role="status" aria-live="polite"></p>
+        <p class="event-booking-form__note event-booking-form__wide">Preview only — this form does not send or save a booking request yet.</p>
+      </form>
+    </dialog>
+    <script type="module" src="./events.ts"></script>
+  </body>
+</html>

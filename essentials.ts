@@ -1,9 +1,11 @@
 import { initializeCallbackForm } from "./callback";
 import { initializeProductShop } from "./product-shop";
 import { initializeScrollReveals } from "./scroll-reveal";
+import { initializeSiteNavigation } from "./site-navigation";
 import { initializeThemeToggle } from "./theme";
 
 initializeThemeToggle();
+initializeSiteNavigation();
 initializeCallbackForm();
 initializeScrollReveals();
 

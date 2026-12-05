@@ -50,9 +50,9 @@ const capOptions: ProductOptions = {
   sizes: ["One size"],
 };
 
-const toteOptions: ProductOptions = {
+const phoneCaseOptions: ProductOptions = {
   colors: [
-    { label: "Natural", color: "#f5ead5", filter: "none" },
+    { label: "Cream", color: "#f5ead5", filter: "none" },
     { label: "Rust", color: "#bd6545", filter: "sepia(.5) saturate(1.7)" },
     { label: "Sage", color: "#6b9b84", filter: "hue-rotate(72deg) saturate(.8)" },
     { label: "Charcoal", color: "#514b48", filter: "grayscale(.7) brightness(.78)" },
@@ -70,10 +70,10 @@ const productOptions: Record<string, ProductOptions> = {
   "grace-hoodie": hoodieOptions,
   "loved-hoodie": hoodieOptions,
   "keep-hoodie": hoodieOptions,
-  "classic-cap": capOptions,
-  "daily-cap": capOptions,
-  "faith-tote": toteOptions,
-  "carry-tote": toteOptions,
+  "classic-cap": phoneCaseOptions,
+  "daily-cap": phoneCaseOptions,
+  "faith-tote": capOptions,
+  "carry-tote": capOptions,
 };
 
 function getElement<T extends Element>(selector: string): T {

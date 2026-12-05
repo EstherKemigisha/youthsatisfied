@@ -26,29 +26,27 @@
   <body>
     <div class="site-header">
       <a class="brand" href="#home" aria-label="YSC — Youth Satisfied in Christ home">
-        <span class="brand__seal" aria-hidden="true">YSC</span>
+        <img class="brand__seal theme-aware-logo" src="./ysc-logo-transparent.png" data-logo-dark="./ysc-logo-transparent.png" data-logo-light="./ysc-logo-light.png" alt="" aria-hidden="true" />
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
         <span class="sr-only">Toggle navigation</span>
-        <span></span><span></span>
+        <span></span><span></span><span></span>
       </button>
 
       <nav class="navigation" id="primary-nav" aria-label="Main navigation">
         <a href="#home">Home</a>
-        <a href="story.html">Our story</a>
-        <a href="#community">Our community</a>
-        <a href="interviews.html">Stories</a>
+        <a href="story.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="interviews.html">Faith Talk</a>
         <a href="essentials.html">Essentials</a>
         <a href="#book-club">Book club</a>
-      </nav>
-
-      <div class="header-actions">
-        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
-          <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+          <span class="theme-toggle__icon" aria-hidden="true">☀</span>
+          <span class="theme-toggle__label">Light mode</span>
         </button>
         <a class="button button--small button--dark" href="#vibe">Get satisfied <span aria-hidden="true">↗</span></a>
-      </div>
+      </nav>
     </div>
 
     <header class="home-hero" id="home" aria-labelledby="home-hero-title">
@@ -76,15 +74,14 @@
         <div class="vibe-card">
           <img
             class="vibe-card__image"
-            src="IMG-20260711-WA0031.jpg"
+            src="IMG-20260711-WA0025.jpg"
             alt="YSC friends smiling together outdoors"
             loading="lazy"
           />
           <div class="vibe-card__content">
             <span class="vibe-card__dots" aria-hidden="true">···</span>
-            <p>Youth Satisfied in Christ started with one question:</p>
-            <p class="vibe-card__question">Why are we young, blessed, but still not happy?</p>
-            <p>We built a safe space where you can be real. No judging. No perfect Christians.</p>
+            <p>Youth Satisfied in Christ is a vibrant community of young people passionate about Jesus — influencing and changing the culture around us through worship, fellowship, and bold faith.</p>
+            <p class="vibe-card__question">From hangouts and Bible study to outreaches and events, we create spaces where you can belong, grow, and carry the fire of God into every part of life.</p>
             <a class="vibe-card__link" href="story.html#story-hero">Read more <span aria-hidden="true">&gt;&gt;&gt;</span></a>
           </div>
         </div>
@@ -97,6 +94,7 @@
         </div>
         <div class="spotlight__image">
           <img
+            data-parallax
             src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=85"
             alt="A joyful crowd gathered at a live music event"
             loading="lazy"
@@ -111,7 +109,7 @@
             From the front row to the quiet ride home, we’re asking young people what faith looks like
             when the music fades. Pull up a chair — these stories are for you, too.
           </p>
-          <a class="button button--primary" href="interviews.html">Watch the interviews <span aria-hidden="true">↗</span></a>
+          <a class="button button--primary" href="interviews.html">Open Faith Talk <span aria-hidden="true">↗</span></a>
           <div class="mini-stats"><span><strong>REAL</strong> voices</span><span><strong>NO</strong> perfect answers</span><span><strong>ALL</strong> heart</span></div>
         </div>
       </section>
@@ -133,24 +131,49 @@
             <div class="offer-card__top"><span class="card-icon" aria-hidden="true">✳</span><span class="card-index">01 / TOGETHER</span></div>
             <h3>Your people.<br />Your place.</h3>
             <p>Find your circle, make new friends, and grow a faith that comes with you everywhere.</p>
-            <a class="card-link" href="#big-call">Come hang with us <span aria-hidden="true">↗</span></a>
             <span class="card-decoration card-decoration--flower" aria-hidden="true">✿</span>
           </article>
           <article class="offer-card offer-card--interviews">
             <div class="offer-card__top"><span class="card-icon" aria-hidden="true">▶</span><span class="card-index">02 / OUT THERE</span></div>
             <h3>Faith in the<br />front row.</h3>
             <p>We hit Christian events and ask the real questions. Catch the moments, music, and stories.</p>
-            <a class="card-link" href="interviews.html">Explore interviews <span aria-hidden="true">↗</span></a>
             <span class="card-decoration card-decoration--star" aria-hidden="true">✦</span>
           </article>
           <article class="offer-card offer-card--giving" id="give">
             <div class="offer-card__top"><span class="card-icon" aria-hidden="true">♡</span><span class="card-index">03 / GIVE BACK</span></div>
             <h3>Love that<br />shows up.</h3>
             <p>Small acts of kindness, everyday essentials, and a community that looks out for one another.</p>
-            <a class="card-link" href="#giving">See how we give <span aria-hidden="true">↗</span></a>
             <span class="card-decoration card-decoration--heart" aria-hidden="true">♡</span>
           </article>
         </div>
+      </section>
+
+      <section class="section home-events" id="events" aria-labelledby="home-events-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">COME THROUGH · MAKE A MEMORY</span>
+            <h2 id="home-events-title">There’s a place<br />for you <em>here.</em></h2>
+          </div>
+          <p>Worship, real talk, and good people. Explore the YSC gatherings and find the one that feels like your kind of room.</p>
+        </div>
+        <div class="home-events__grid">
+          <button class="home-event-card" type="button" data-home-event-open data-event-id="link-up" data-event-title="YSC Link-Up" data-event-description="Worship, games, real talk, and a chance to meet other young people following Jesus. Come as you are and bring a friend." data-event-date="Date to be announced" data-event-location="Venue to be announced">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="" loading="lazy" />
+            <span class="home-event-card__number">01 / LINK-UP</span>
+            <h3>Find your people.</h3>
+          </button>
+          <button class="home-event-card" type="button" data-home-event-open data-event-id="worship-night" data-event-title="Worship Night" data-event-description="A night for shared worship, prayer, and songs that bring the YSC community together." data-event-date="Date to be announced" data-event-location="Venue to be announced">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="" loading="lazy" />
+            <span class="home-event-card__number">02 / WORSHIP NIGHT</span>
+            <h3>Make room for praise.</h3>
+          </button>
+          <button class="home-event-card" type="button" data-home-event-open data-event-id="word-and-chill" data-event-title="Word &amp; Chill" data-event-description="A relaxed space to read Scripture, ask honest questions, and connect over the Word." data-event-date="Date to be announced" data-event-location="Venue to be announced">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="" loading="lazy" />
+            <span class="home-event-card__number">03 / WORD &amp; CHILL</span>
+            <h3>Bring your questions.</h3>
+          </button>
+        </div>
+        <a class="button button--primary home-events__all" href="events.html">See all events <span aria-hidden="true">↗</span></a>
       </section>
 
       <section class="book-club-feature" id="book-club" aria-labelledby="home-book-club-title">
@@ -235,6 +258,17 @@
           <p class="product-dialog__note">Product photos, prices, color previews, and stock are illustrative samples — please confirm final details with YSC.</p>
         </div>
       </dialog>
+      <dialog class="event-detail-dialog" data-home-event-dialog aria-labelledby="home-event-dialog-title">
+        <button class="product-dialog__close" type="button" data-home-event-close aria-label="Close event details">×</button>
+        <img class="event-detail-dialog__image" data-home-event-image src="" alt="" />
+        <div class="event-detail-dialog__copy">
+          <span class="section-kicker">YSC GATHERING</span>
+          <h2 id="home-event-dialog-title" data-home-event-title></h2>
+          <p data-home-event-description></p>
+          <div class="event-detail-dialog__meta"><span>Date</span><strong data-home-event-date></strong><span>Location</span><strong data-home-event-location></strong></div>
+          <a class="button button--primary" data-home-event-more href="events.html">Full event details <span aria-hidden="true">↗</span></a>
+        </div>
+      </dialog>
       <section class="callback-section home-callback" id="big-call" aria-labelledby="callback-title">
         <span class="callback-section__eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
         <h2 id="callback-title">The Big Call</h2>
@@ -255,11 +289,10 @@
     <footer class="footer">
       <div class="footer__main">
         <a class="brand brand--footer" href="#" aria-label="YSC — Youth Satisfied in Christ home">
-          <span class="brand__seal" aria-hidden="true">YSC</span>
-          <span class="brand__lockup"><span class="brand__name">Youth Satisfied</span><span class="brand__full">IN CHRIST</span></span>
+          <img class="brand__seal theme-aware-logo" src="./ysc-logo-transparent.png" data-logo-dark="./ysc-logo-transparent.png" data-logo-light="./ysc-logo-light.png" alt="" aria-hidden="true" />
         </a>
         <p>A community of young people<br />influencing culture for Jesus.</p>
-        <div class="footer__links"><a href="story.html">Our story</a><a href="#community">Our community</a><a href="interviews.html">Interviews</a><a href="#giving">Fuel the mission</a><a href="essentials.html">Essentials</a><a href="#book-club">Book club</a></div>
+        <div class="footer__links"><a href="story.html">About</a><a href="events.html">Events</a><a href="interviews.html">Faith Talk</a><a href="#giving">Fuel the mission</a><a href="essentials.html">Essentials</a><a href="#book-club">Book club</a></div>
         <a class="footer__back-top" href="#" aria-label="Back to top">↑</a>
       </div>
       <div class="footer__bottom"><span>MADE WITH LOVE &amp; A LITTLE EXTRA GRACE ✳</span><span>YSC — YOUTH SATISFIED IN CHRIST</span><span>© <span id="year"></span> YSC</span></div>

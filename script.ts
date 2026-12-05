@@ -1,6 +1,8 @@
 import { initializeCallbackForm } from "./callback";
 import { initializeGivingMethods } from "./giving";
+import { initializeHomeEventDialog } from "./home-event-dialog";
 import { initializeScrollReveals } from "./scroll-reveal";
+import { initializeSiteNavigation } from "./site-navigation";
 import { initializeThemeToggle } from "./theme";
 
 function getElement<T extends Element>(selector: string): T {
@@ -14,23 +16,9 @@ function getElement<T extends Element>(selector: string): T {
 initializeThemeToggle();
 initializeCallbackForm();
 initializeGivingMethods();
+initializeHomeEventDialog();
 initializeScrollReveals();
-
-const menuToggle = getElement<HTMLButtonElement>(".menu-toggle");
-const navigation = getElement<HTMLElement>(".navigation");
-
-menuToggle.addEventListener("click", () => {
-  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-  menuToggle.setAttribute("aria-expanded", String(!isOpen));
-  navigation.classList.toggle("is-open", !isOpen);
-});
-
-navigation.querySelectorAll<HTMLAnchorElement>("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navigation.classList.remove("is-open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  });
-});
+initializeSiteNavigation();
 
 document.querySelectorAll<HTMLButtonElement>("[data-scroll-to]").forEach((button) => {
   button.addEventListener("click", () => {

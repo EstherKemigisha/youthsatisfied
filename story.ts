@@ -1,8 +1,10 @@
 import { initializeCallbackForm } from "./callback";
 import { initializeScrollReveals } from "./scroll-reveal";
+import { initializeSiteNavigation } from "./site-navigation";
 import { initializeThemeToggle } from "./theme";
 
 initializeThemeToggle();
+initializeSiteNavigation();
 initializeCallbackForm();
 initializeScrollReveals();
 
