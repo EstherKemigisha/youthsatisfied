@@ -33,29 +33,30 @@
         <a href="interviews.html">Faith Talk</a>
         <a href="essentials.html">Essentials</a>
         <a href="book-club.html">Book club</a>
+      </nav>
+      <div class="story-header__actions">
         <button class="theme-toggle" type="button" aria-label="Switch to light mode">
           <span class="theme-toggle__icon" aria-hidden="true">☀</span>
           <span class="theme-toggle__label">Light mode</span>
         </button>
         <a class="button button--small story-nav__cta" href="index.html#vibe">Get satisfied <span aria-hidden="true">↗</span></a>
-      </nav>
+      </div>
     </header>
 
     <main>
       <section class="story-hero story-hero--collage" id="story-hero" aria-labelledby="story-hero-title">
         <div class="story-hero__content">
           <p class="story-hero__eyebrow">YSC · ABOUT US</p>
-          <h1 class="story-hero__headline" id="story-hero-title">
-            <span class="story-hero__line">A generation</span>
-            <span class="story-hero__line story-hero__line--accent">satisfied in Christ.</span>
-          </h1>
+          <h1 class="sr-only" id="story-hero-title">About Youth Satisfied in Christ</h1>
           <p class="story-hero__tagline">Young people finding real joy in Jesus — and changing the culture around us through bold faith.</p>
           <a class="button button--primary story-hero__cta" href="#story-intro">Meet our story <span aria-hidden="true">↓</span></a>
         </div>
       </section>
 
       <section class="story-manifesto" aria-label="YSC values">
-        <span>REAL FAITH</span><i aria-hidden="true">✳</i><span>REAL COMMUNITY</span><i aria-hidden="true">✳</i><span>REAL JOY</span>
+        <div class="story-manifesto__value story-manifesto__value--faith"><span>REAL</span><strong>FAITH</strong></div>
+        <div class="story-manifesto__value story-manifesto__value--community"><span>REAL</span><strong>COMMUNITY</strong></div>
+        <div class="story-manifesto__value story-manifesto__value--joy"><span>REAL</span><strong>JOY</strong></div>
       </section>
 
       <section class="story-intro" id="story-intro" aria-labelledby="story-intro-title">
@@ -191,6 +192,9 @@
     </main>
 
     <footer class="story-footer">
+      <a class="story-footer__brand" href="index.html" aria-label="YSC home">
+        <img class="story-footer__logo theme-aware-logo" src="./ysc-logo-transparent.png" data-logo-dark="./ysc-logo-transparent.png" data-logo-light="./ysc-logo-light.png" alt="" aria-hidden="true" />
+      </a>
       <a href="index.html">← Back to YSC home</a>
       <span>YSC — YOUTH SATISFIED IN CHRIST</span>
     </footer>
