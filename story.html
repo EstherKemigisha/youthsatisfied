@@ -1,26 +1,27 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="description" content="Our story, our people, and a place for you in the Youth Satisfied in Christ community." />
-    <title>Our Story — Youth Satisfied in Christ</title>
+    <meta name="description" content="Youth Satisfied in Christ — a vibrant community of young people influencing culture for Jesus. Find your people, grow in faith, and carry the fire." />
+    <title>About YSC · Youth Satisfied in Christ</title>
+    <link rel="icon" type="image/png" href="./ysc-logo-transparent.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Bebas+Neue&family=Lobster&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.0.0/index.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5.0.0/index.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bebas-neue@5.0.0/index.min.css" />
     <link rel="stylesheet" href="styles.css" />
-    <script>
-      (() => {
-        const savedTheme = localStorage.getItem("ysc-theme");
-        document.documentElement.dataset.theme = savedTheme || "dark";
-      })();
-    </script>
   </head>
   <body class="story-page">
     <header class="story-header">
-      <a class="story-brand" href="index.html" aria-label="YSC home">
+      <a class="brand story-brand" href="index.html" aria-label="YSC — Youth Satisfied in Christ home">
         <img class="story-brand__seal theme-aware-logo" src="./ysc-logo-transparent.png" data-logo-dark="./ysc-logo-transparent.png" data-logo-light="./ysc-logo-light.png" alt="" aria-hidden="true" />
+        <div class="story-brand__lockup">
+          <span class="story-brand__name">Youth Satisfied in Christ</span>
+          <span class="story-brand__full">YSC</span>
+        </div>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
         <span class="sr-only">Toggle navigation</span>
@@ -52,6 +53,15 @@
           <p class="story-hero__tagline">Young people finding real joy in Jesus — and changing the culture around us through bold faith.</p>
           <a class="button button--primary story-hero__cta" href="#story-intro">Meet our story <span aria-hidden="true">↓</span></a>
         </div>
+        <div class="story-hero__collage" aria-hidden="true">
+          <img class="story-hero__photo story-hero__photo--one" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85" alt="A group of young people sharing a joyful moment together" loading="lazy" />
+          <img class="story-hero__photo story-hero__photo--two" src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=85" alt="A crowd sharing a live music moment together" loading="lazy" />
+          <img class="story-hero__photo story-hero__photo--three" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="A group sharing ideas and building community around a table" loading="lazy" />
+          <div class="story-hero__line story-hero__line--main">Faith that feels like <em>family.</em></div>
+          <div class="story-hero__line story-hero__line--accent">Real people. Real talk. Real Jesus.</div>
+          <p class="story-hero__tagline">Come as you are. Find your people.</p>
+          <a class="button button--primary story-hero__cta" href="#story-intro">Start the journey <span aria-hidden="true">↘</span></a>
+        </div>
       </section>
 
       <section class="story-intro" id="story-intro" aria-labelledby="story-intro-title">
@@ -71,12 +81,12 @@
         <div class="story-carousel__frame">
           <div class="story-carousel__track" data-carousel-track tabindex="0" aria-label="Community photos">
             <figure class="story-carousel__slide">
-              <img src="images/download (31).jpeg" alt="Community gathered together in faith" loading="lazy" />
+              <img src="images/download (36).jpeg" alt="Friends sharing a joyful moment together" loading="lazy" />
               <figcaption>Real people. Real joy. Room for you.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="images/Word and Grace _ Scripture Reminders for Everyday Faith.jpeg" alt="Scripture reminders for everyday faith" loading="lazy" />
-              <figcaption>There’s a place for you here.</figcaption>
+              <img src="images/Top Bible Study Ideas to Deepen Your Faith.jpeg" alt="Bible study together" loading="lazy" />
+              <figcaption>There's a place for you here.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
               <img src="images/download (36).jpeg" alt="Friends sharing a joyful moment together" loading="lazy" />
@@ -87,11 +97,11 @@
               <figcaption>Faith that feels like family.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="images/download (31).jpeg" alt="Scripture reminders for everyday faith" loading="lazy" />
+              <img src="images/download (36).jpeg" alt="Friends sharing a joyful moment together" loading="lazy" />
               <figcaption>Come as you are. Find your people.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
-              <img src="images/Word and Grace _ Scripture Reminders for Everyday Faith.jpeg" alt="Scripture reminders for everyday faith" loading="lazy" />
+              <img src="images/Top Bible Study Ideas to Deepen Your Faith.jpeg" alt="Bible study together" loading="lazy" />
               <figcaption>Good days, shared together.</figcaption>
             </figure>
             <figure class="story-carousel__slide">
@@ -112,17 +122,15 @@
             <button type="button" data-carousel-to="6" aria-label="Show photo 7"></button>
           </div>
           <button class="carousel-arrow" type="button" data-carousel-next aria-label="Next photo">→</button>
-          <button class="carousel-autoplay" type="button" data-carousel-autoplay aria-label="Pause automatic slide rotation">Ⅱ</button>
         </div>
       </section>
 
-      <section class="story-what-we-do" id="what-we-do" aria-labelledby="what-we-do-title">
+      <section class="what-we-do" id="what-we-do" aria-labelledby="what-we-do-title">
         <div class="section-heading">
           <div>
-            <span class="section-kicker">SECTION 3 · HOW WE SHOW UP</span>
-            <h2 id="what-we-do-title">What We Do</h2>
+            <span class="section-kicker">WHAT WE DO</span>
+            <h2 id="what-we-do-title">Four ways<br />we <em>show up.</em></h2>
           </div>
-          <p>Faith grows in the ways we gather, learn, serve, and stay connected.</p>
         </div>
         <div class="what-we-do-grid">
           <article class="what-we-do-card">
@@ -153,31 +161,21 @@
       </section>
 
       <section class="callback-section" id="callback" aria-labelledby="callback-title">
-        <span class="callback-section__eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
-        <h2 id="callback-title">The Big Call</h2>
-        <p class="callback-section__subtitle">Join the Movement</p>
-        <p class="callback-section__promise">You belong here, you don’t have to have it all figured out</p>
+        <div class="callback-section__header">
+          <span class="section-kicker">JOIN THE MOVEMENT</span>
+          <h2 id="callback-title">The Big Call</h2>
+          <p class="callback-section__subtitle">Join the Movement</p>
+          <p class="callback-section__promise">You belong here, you don't have to have it all figured out</p>
+        </div>
         <form class="callback-form" data-callback-form aria-labelledby="callback-title">
-          <label class="callback-field">
-            <span class="sr-only">Name</span>
-            <input type="text" name="name" autocomplete="name" placeholder="Name" required />
-          </label>
-          <label class="callback-field">
-            <span class="sr-only">Email</span>
-            <input type="email" name="email" autocomplete="email" placeholder="Email" required />
-          </label>
-          <label class="callback-field">
-            <span class="sr-only">Message</span>
-            <input type="text" name="message" placeholder="Message" required />
-          </label>
-          <label class="callback-field">
-            <span class="sr-only">Phone number</span>
-            <input type="tel" name="phone" autocomplete="tel" placeholder="Phone.No" required />
-          </label>
+          <label class="callback-field"><span class="sr-only">Name</span><input type="text" name="name" autocomplete="name" placeholder="Name" required /></label>
+          <label class="callback-field"><span class="sr-only">Email</span><input type="email" name="email" autocomplete="email" placeholder="Email" required /></label>
+          <label class="callback-field"><span class="sr-only">Message</span><input type="text" name="message" placeholder="Message" required /></label>
+          <label class="callback-field"><span class="sr-only">Phone number</span><input type="tel" name="phone" autocomplete="tel" placeholder="Phone.No" required /></label>
           <button class="callback-submit" type="submit">You belong here <span aria-hidden="true">↗</span></button>
         </form>
         <p class="callback-message" data-callback-message aria-live="polite"></p>
-        <p class="callback-note">This form is a preview and isn’t connected to a message service yet.</p>
+        <p class="callback-note">This form is a preview and isn't connected to a message service yet.</p>
       </section>
     </main>
 
