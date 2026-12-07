@@ -1984,6 +1984,25 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
     radial-gradient(ellipse at 77% 48%, color-mix(in srgb, var(--orange) 12%, transparent), transparent 44%),
     var(--page);
 }
+.story-hero--collage[style*="background-image"] {
+  background-image: var(--hero-bg-img, none), radial-gradient(ellipse at 77% 48%, color-mix(in srgb, var(--orange) 12%, transparent), transparent 44%), var(--page);
+  background-size: cover, auto, auto;
+  background-position: center, 77% 48%, center;
+  background-repeat: no-repeat, no-repeat, repeat;
+}
+.story-hero--collage[style*="background-image"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  background-image: var(--hero-bg-img, none);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.25;
+  z-index: 0;
+}
+.story-hero--collage[style*="background-image"] .story-hero__content { position: relative; z-index: 1; }
 :root[data-theme="dark"] .story-hero--collage {
   background:
     radial-gradient(ellipse at 77% 48%, color-mix(in srgb, var(--orange) 17%, transparent), transparent 44%),
