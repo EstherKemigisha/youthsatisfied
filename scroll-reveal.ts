@@ -39,11 +39,19 @@ export function initializeScrollReveals(): void {
               : element.matches(".book-club-feature__book, .book-club-current-read, .book-club-next-book__cover")
                 ? "shelf"
                 : "";
+
         const staggerSelector = ".offer-card, .interview-card, .playlist-card, .what-we-do-card, .essentials-product, .book-club-feature__book, .book-club-current-read, .book-club-next-book__cover, .home-event-card, .event-slide";
         const staggeredSiblings = Array.from(element.parentElement?.children ?? []).filter((sibling) => sibling.matches(staggerSelector));
         const siblingIndex = staggeredSiblings.indexOf(element);
         const delay = siblingIndex < 0 ? 0 : Math.min(siblingIndex, 5) * 100;
-        if (revealKind) element.classList.add(`reveal--${revealKind}`);
+
+        let cardSide = "";
+        if (element.matches(".what-we-do-card, .offer-card, .story-card, .home-event-card, .shop-product, .playlist-card, .book-club-step, .book-club-next-book, .event-slide")) {
+          cardSide = siblingIndex % 2 === 0 ? "from-left" : "from-right";
+        }
+
+        const finalKind = cardSide || revealKind;
+        if (finalKind) element.classList.add(`reveal--${finalKind}`);
         element.style.setProperty("--reveal-delay", `${delay}ms`);
         element.classList.add("reveal");
         observer.observe(element);
@@ -53,6 +61,8 @@ export function initializeScrollReveals(): void {
 
   const parallaxImages = [...document.querySelectorAll<HTMLElement>("[data-parallax]")];
   if (parallaxImages.length === 0) return;
+
+  const narrowScreen = window.matchMedia("(max-width: 768px)");
 
   let animationFrame = 0;
   const updateParallax = (): void => {
@@ -76,16 +86,27 @@ export function initializeScrollReveals(): void {
     animationFrame = 0;
     parallaxImages.forEach((image) => image.style.removeProperty("--parallax-offset"));
   };
+  const startParallax = (): void => {
+    window.addEventListener("scroll", scheduleParallax, { passive: true });
+    window.addEventListener("resize", scheduleParallax);
+    scheduleParallax();
+  };
 
-  window.addEventListener("scroll", scheduleParallax, { passive: true });
-  window.addEventListener("resize", scheduleParallax);
+  if (!narrowScreen.matches) {
+    startParallax();
+  }
+
+  narrowScreen.addEventListener("change", (event) => {
+    if (event.matches) stopParallax();
+    else startParallax();
+  });
+
   reducedMotion.addEventListener("change", (event) => {
     if (event.matches) stopParallax();
-    else {
+    else if (!narrowScreen.matches) {
       window.addEventListener("scroll", scheduleParallax, { passive: true });
       window.addEventListener("resize", scheduleParallax);
       scheduleParallax();
     }
   });
-  scheduleParallax();
 }
