@@ -1915,7 +1915,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 }
 @media (max-width: 720px) {
   .vibe-card { min-height: 0; }
-  .what-we-do-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .what-we-do-grid { grid-template-columns: 1fr; }
   .essentials-preview { grid-template-columns: 1fr; gap: 30px; }
   .essentials-preview__image { aspect-ratio: 4 / 3; }
   .essentials-page .essentials-hero__copy { grid-column: 1; grid-row: 1; }

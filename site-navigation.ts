@@ -10,6 +10,7 @@ export function initializeSiteNavigation(): void {
   function setOpen(isOpen: boolean): void {
     toggle.setAttribute("aria-expanded", String(isOpen));
     nav.classList.toggle("is-open", isOpen);
+    document.body.style.overflow = isOpen ? "hidden" : "";
   }
 
   toggle.addEventListener("click", () => {
