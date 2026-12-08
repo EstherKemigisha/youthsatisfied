@@ -950,7 +950,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   0% { left: 10%; opacity: .35; }
   100% { left: 80%; opacity: .8; }
 }
-.story-page { min-height: 100vh; background: var(--page); color: var(--ink); font-family: "Montserrat", sans-serif; }
+.story-page { min-height: 100vh; background: var(--page); color: var(--ink); font-family: "Montserrat", sans-serif; overflow-x: hidden; }
 .story-header {
   position: sticky;
   z-index: 20;
@@ -1267,17 +1267,6 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   color: #fff;
   isolation: isolate;
   text-align: center;
-}
-.home-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: url("../images/WhatsApp Image 2026-12-07 at 11.55.39 PM.jpeg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  opacity: 1;
-  z-index: 0;
 }
 .home-hero__content { position: relative; z-index: 1; display: flex; width: min(100%, 1240px); flex-direction: column; align-items: center; transform: scale(.94); }
 .home-hero__eyebrow {
@@ -2249,13 +2238,13 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 .book-club-feature__illustration { width: 100%; aspect-ratio: 1; border-radius: 12px; object-fit: cover; }
 
 @media (max-width: 900px) {
-  .story-hero--collage { grid-template-columns: minmax(0, 1fr) minmax(260px, .85fr); padding-right: 6%; padding-left: 6%; }
+  .story-hero--collage { grid-template-columns: minmax(0, 1fr) minmax(260px, .85fr); padding-right: 6%; padding-left: 6%; overflow-x: hidden; }
   .story-hero__collage { min-height: 330px; }
   .events-hero { padding-right: 6%; padding-left: 6%; }
   .event-slide { min-width: min(88vw, 720px); flex-basis: min(88vw, 720px); }
 }
 @media (max-width: 720px) {
-  .story-hero--collage { min-height: 0; grid-template-columns: 1fr; gap: 28px; padding: 58px 7% 78px; }
+  .story-hero--collage { min-height: 0; grid-template-columns: 1fr; gap: 28px; padding: 58px 7% 78px; overflow-x: hidden; }
   .story-hero--collage .story-hero__headline { font-size: clamp(48px, 11vw, 76px); }
   .story-hero__collage { width: min(100%, 500px); height: min(82vw, 420px); min-height: 300px; }
   .story-hero--collage .story-hero__scroll { bottom: 20px; }
