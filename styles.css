@@ -1358,7 +1358,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   color: var(--header-text);
 }
 :root[data-theme="light"] .home-hero__eyebrow,
-:root[data-theme="light"] .home-hero__christ { color: var(--header-text); }
+:root[data-theme="light"] .home-hero__christ { color: #fff; }
 :root[data-theme="light"] .home-hero__tagline,
 :root[data-theme="light"] .home-hero__scroll { color: var(--orange-deep); }
 @keyframes home-hero-enter {
