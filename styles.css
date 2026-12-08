@@ -1020,10 +1020,9 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   height: 100%;
   object-fit: cover;
   object-position: center 38%;
-  opacity: .84;
-  transition: opacity 260ms ease, transform 700ms ease;
+  transition: transform 700ms ease;
 }
-.story-carousel__slide:hover img { opacity: .94; transform: scale(1.02); }
+.story-carousel__slide:hover img { transform: scale(1.02); }
 .story-carousel__slide figcaption {
   position: absolute;
   z-index: 2;
@@ -1189,6 +1188,8 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 .story-footer__logo { display: block; width: 78px; height: auto; object-fit: contain; }
 :root[data-theme="light"] .footer,
 :root[data-theme="light"] .story-footer { background: #000; color: #fff; }
+:root[data-theme="dark"] .footer,
+:root[data-theme="dark"] .story-footer { background: #000; color: #fff; }
 :root[data-theme="light"] .brand--footer .brand__name,
 :root[data-theme="light"] .story-footer a { color: #fff; }
 :root[data-theme="light"] .brand--footer .brand__full,
@@ -1196,8 +1197,17 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 :root[data-theme="light"] .footer__links,
 :root[data-theme="light"] .footer__bottom,
 :root[data-theme="light"] .story-footer span { color: #ccc; }
+:root[data-theme="dark"] .brand--footer .brand__name,
+:root[data-theme="dark"] .story-footer a { color: #fff; }
+:root[data-theme="dark"] .brand--footer .brand__full,
+:root[data-theme="dark"] .footer__main > p,
+:root[data-theme="dark"] .footer__links,
+:root[data-theme="dark"] .footer__bottom,
+:root[data-theme="dark"] .story-footer span { color: #ccc; }
 :root[data-theme="light"] .footer__bottom { border-top-color: var(--line); }
 :root[data-theme="light"] .footer__back-top { border-color: color-mix(in srgb, var(--ink) 35%, transparent); }
+:root[data-theme="dark"] .footer__bottom { border-top-color: var(--line); }
+:root[data-theme="dark"] .footer__back-top { border-color: color-mix(in srgb, var(--ink) 35%, transparent); }
 :root[data-theme="light"] .story-header .story-brand__seal { filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3)); }
 
 @media (max-width: 720px) {
