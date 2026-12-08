@@ -1427,7 +1427,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 .story-hero__tagline {
   margin: clamp(24px, 4vh, 38px) 0 0;
   color: #fff;
-  font: 700 clamp(48px, 11vw, 128px)/.85 "Montserrat", sans-serif;
+  font: 700 clamp(52px, 12vw, 140px)/.85 "Montserrat", sans-serif;
   letter-spacing: -.06em;
   text-transform: uppercase;
   animation: story-hero-enter 750ms 350ms both;
@@ -2015,7 +2015,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 .story-hero--collage .story-hero__headline { align-items: flex-start; gap: .06em; font-size: clamp(48px, 7.5vw, 100px); line-height: .96; letter-spacing: -.085em; }
 .story-hero--collage .story-hero__line { display: block; animation: story-collage-copy-in 700ms both; }
 .story-hero--collage .story-hero__line--accent { color: var(--orange-deep); font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-style: italic; animation-delay: 130ms; }
-.story-hero--collage .story-hero__tagline { max-width: 440px; margin: 24px 0 25px; color: var(--ink-soft); font-size: clamp(20px, 2.5vw, 32px); animation: story-collage-copy-in 700ms 230ms both; }
+.story-hero--collage .story-hero__tagline { max-width: 440px; margin: 24px 0 25px; color: #fff; font-size: clamp(52px, 12vw, 140px); line-height: .85; animation: story-collage-copy-in 700ms 230ms both; }
 .story-hero--collage .story-hero__cta { animation: story-collage-copy-in 700ms 330ms both; }
 .story-hero__collage { position: relative; width: min(100%, 560px); height: min(59vw, 560px); min-height: 390px; justify-self: center; }
 .story-hero__photo { position: absolute; overflow: hidden; margin: 0; border: 7px solid var(--page); border-radius: 12px; background: var(--surface-soft); box-shadow: var(--shadow); }
