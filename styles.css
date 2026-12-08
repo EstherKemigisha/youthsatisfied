@@ -1188,14 +1188,14 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 .story-footer__brand { display: inline-flex; flex: 0 0 auto; align-items: center; }
 .story-footer__logo { display: block; width: 78px; height: auto; object-fit: contain; }
 :root[data-theme="light"] .footer,
-:root[data-theme="light"] .story-footer { background: var(--surface-soft); color: var(--ink); }
+:root[data-theme="light"] .story-footer { background: #000; color: #fff; }
 :root[data-theme="light"] .brand--footer .brand__name,
-:root[data-theme="light"] .story-footer a { color: var(--ink); }
+:root[data-theme="light"] .story-footer a { color: #fff; }
 :root[data-theme="light"] .brand--footer .brand__full,
 :root[data-theme="light"] .footer__main > p,
 :root[data-theme="light"] .footer__links,
 :root[data-theme="light"] .footer__bottom,
-:root[data-theme="light"] .story-footer span { color: var(--ink-soft); }
+:root[data-theme="light"] .story-footer span { color: #ccc; }
 :root[data-theme="light"] .footer__bottom { border-top-color: var(--line); }
 :root[data-theme="light"] .footer__back-top { border-color: color-mix(in srgb, var(--ink) 35%, transparent); }
 
