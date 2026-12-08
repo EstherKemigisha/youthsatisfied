@@ -32,8 +32,8 @@
   --coral-pink-text: #542F2B;
   --mustard-bg: #F8E8AE;
   --mustard-text: #493916;
-  --powder-blue-bg: #9FB6D8;
-  --powder-blue-text: #243B50;
+--powder-blue-bg: #243443;
+--powder-blue-text: #DFECF8;
   --deep-blue-bg: #243443;
   --deep-blue-text: #DFECF8;
   --warm-cream-bg: #F5E9D5;
@@ -1303,7 +1303,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   --hero-christ-scale: 1;
   display: block;
   color: #fff;
-  font: 400 clamp(82px, min(26vw, 32vh), 350px)/.86 "Lobster", "Allura", cursive;
+  font: 400 clamp(62px, min(20vw, 24vh), 240px)/.86 "Lobster", "Allura", cursive;
   letter-spacing: -.035em;
   transform: scaleX(var(--hero-christ-scale));
   white-space: nowrap;

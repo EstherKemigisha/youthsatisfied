@@ -22,7 +22,7 @@ export function initializeGivingMethods(): void {
   const formMessage = message;
 
   function getSelectedMethod(): string {
-    const checked = form.querySelector<HTMLInputElement>('input[name="method"]:checked');
+    const checked = form!.querySelector<HTMLInputElement>('input[name="method"]:checked');
     return checked ? checked.value : "";
   }
 
