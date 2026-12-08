@@ -1431,6 +1431,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   font: 700 clamp(52px, 12vw, 140px)/.85 "Montserrat", sans-serif;
   letter-spacing: -.06em;
   text-transform: uppercase;
+  white-space: nowrap;
   animation: story-hero-enter 750ms 350ms both;
 }
 .story-hero__scroll {
