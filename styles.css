@@ -1256,11 +1256,6 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
     linear-gradient(145deg, #f3eadb, #efe2ce 72%, #e8d8c0);
   color: var(--header-text);
 }
-:root[data-theme="light"] .story-hero__eyebrow { color: var(--header-muted); }
-:root[data-theme="light"] .story-hero__phrase--faith { color: var(--orange-deep); }
-:root[data-theme="light"] .story-hero__phrase--joy { color: #147c6c; }
-:root[data-theme="light"] .story-hero__phrase--community { color: #d83a4d; }
-:root[data-theme="light"] .story-hero__tagline,
 :root[data-theme="light"] .story-hero__scroll { color: var(--orange-deep); }
 :root[data-theme="light"] .story-carousel__slide::after {
   background: linear-gradient(125deg, rgb(95 70 42 / 7%), rgb(95 70 42 / 19%));
@@ -1278,6 +1273,16 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   color: #fff;
   isolation: isolate;
   text-align: center;
+}
+.home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/landing.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
 }
 .home-hero__content { position: relative; z-index: 1; display: flex; width: min(100%, 1240px); flex-direction: column; align-items: center; transform: scale(.94); }
 .home-hero__eyebrow {
@@ -1387,8 +1392,8 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   position: relative;
   display: grid;
   place-items: center;
-  min-height: calc(100vh - 72px);
-  min-height: calc(100svh - 72px);
+  min-height: 110vh;
+  min-height: calc(110svh - 72px);
   overflow: hidden;
   padding: clamp(28px, 8vh, 90px) 6%;
   background: #000;
@@ -1419,25 +1424,12 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   font: 400 clamp(2.4rem, 12.4vw, 10.5rem)/.9 "Anton", "Bebas Neue", Impact, sans-serif;
   letter-spacing: -.035em;
 }
-.story-hero__phrase {
-  grid-area: 1 / 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .18em;
-  max-width: 100%;
-  white-space: nowrap;
-  animation: story-phrase-cycle 9s infinite both;
-}
-.story-hero__phrase--faith { color: #b96c35; animation-delay: 0s; }
-.story-hero__phrase--joy { color: #10c4ae; animation-delay: -3s; }
-.story-hero__phrase--community { color: #ff344d; animation-delay: -6s; }
-.story-hero__phrase > span:first-child { font-size: .54em; letter-spacing: -.025em; }
 .story-hero__tagline {
   margin: clamp(24px, 4vh, 38px) 0 0;
   color: #fff;
-  font: italic 700 clamp(18px, 2vw, 28px)/1.12 "Playfair Display", Georgia, serif;
-  letter-spacing: -.025em;
+  font: 700 clamp(48px, 11vw, 128px)/.85 "Montserrat", sans-serif;
+  letter-spacing: -.06em;
+  text-transform: uppercase;
   animation: story-hero-enter 750ms 350ms both;
 }
 .story-hero__scroll {
@@ -1589,6 +1581,8 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 .essentials-hero__title span { display: block; }
 .essentials-hero__copy > .essentials-hero__tagline { margin: 0 0 16px; color: var(--ink); font-size: clamp(21px, 2.4vw, 32px); font-weight: 700; line-height: 1.15; letter-spacing: -.045em; }
 .essentials-hero__tagline em { color: var(--orange-deep); font-family: "Playfair Display", Georgia, serif; font-weight: 600; }
+:root[data-theme="light"] .essentials-hero h1.essentials-hero__title { color: var(--ink); }
+:root[data-theme="light"] .essentials-hero__copy > p { color: var(--ink); }
 .interviews-hero__image,
 .essentials-hero__image {
   position: relative;

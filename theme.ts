@@ -20,7 +20,10 @@ export function initializeThemeToggle(): void {
     themeColor.content = isDark ? "#000000" : "#f8efdf";
   }
 
-  setTheme(root.dataset.theme === "dark" ? "dark" : "light");
+  const savedTheme = localStorage.getItem("ysc-theme");
+  const initialTheme = (savedTheme === "dark" || savedTheme === "light") ? savedTheme : (root.dataset.theme === "dark" ? "dark" : "light");
+  setTheme(initialTheme);
+
   themeToggle.addEventListener("click", () => {
     setTheme(root.dataset.theme === "dark" ? "light" : "dark");
   });
