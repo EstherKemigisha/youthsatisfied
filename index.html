@@ -203,12 +203,21 @@
         <form class="giving-form" data-giving-form aria-labelledby="giving-form-title">
           <span class="giving-form__kicker">GIVING OPTIONS</span>
           <h3 id="giving-form-title">Choose how you’d like to give.</h3>
-          <label for="giving-method">Giving method</label>
-          <select id="giving-method" name="method" data-giving-method required>
-            <option value="mobile">Mobile money</option>
-            <option value="bank">Bank transfer</option>
-            <option value="in-person">In person</option>
-          </select>
+          <label class="giving-label">Giving method</label>
+          <div class="giving-methods" role="radiogroup" aria-labelledby="giving-form-title">
+            <label class="giving-method" data-giving-method="mobile">
+              <input type="radio" name="method" value="mobile" required />
+              <span class="giving-method__label">Mobile money</span>
+            </label>
+            <label class="giving-method" data-giving-method="bank">
+              <input type="radio" name="method" value="bank" required />
+              <span class="giving-method__label">Bank transfer</span>
+            </label>
+            <label class="giving-method" data-giving-method="in-person">
+              <input type="radio" name="method" value="in-person" required />
+              <span class="giving-method__label">In person</span>
+            </label>
+          </div>
           <div class="giving-form__guidance">
             <span>HOW TO GIVE</span>
             <p class="giving-methods__instruction" data-giving-instructions aria-live="polite">Open your mobile-money menu and choose Send Money. Enter the official YSC number provided by the team, verify the recipient name and amount, then confirm and keep your receipt. No number is published here.</p>
@@ -277,7 +286,7 @@
     <footer class="footer">
       <div class="footer__main">
         <a class="brand brand--footer" href="#" aria-label="YSC — Youth Satisfied in Christ home">
-          <img class="brand__seal theme-aware-logo" src="/ysc-logo-transparent.png" data-logo-dark="/ysc-logo-transparent.png" data-logo-light="/ysc-logo-light.png" alt="" aria-hidden="true" />
+          <img class="brand__seal theme-aware-logo" src="/ysc-logo-transparent.png" data-logo-dark="/ysc-logo-transparent.png" data-logo-light="/ysc-logo-transparent.png" alt="" aria-hidden="true" />
         </a>
         <p>A community of young people<br />influencing culture for Jesus.</p>
         <div class="footer__links"><a href="story.html">About</a><a href="events.html">Events</a><a href="interviews.html">Faith Talk</a><a href="#giving">Fuel the mission</a><a href="essentials.html">Essentials</a><a href="#book-club">Book club</a></div>
