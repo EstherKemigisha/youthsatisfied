@@ -967,7 +967,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   backdrop-filter: blur(12px);
 }
 .story-brand { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; }
-.story-brand__seal { display: block; width: 39px; height: 39px; flex: 0 0 39px; object-fit: contain; }
+.story-brand__seal { display: block; width: 52px; height: 52px; flex: 0 0 52px; object-fit: contain; }
 .story-brand small { display: block; margin-top: 2px; color: var(--header-muted); font-size: 9px; letter-spacing: .16em; }
 .story-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: clamp(16px, 3vw, 36px); }
 .story-nav a, .story-footer a { color: var(--header-text); font-size: 13px; font-weight: 600; transition: color 160ms ease; }
