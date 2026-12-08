@@ -2606,13 +2606,13 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   /* Images keep aspect ratios and fit their containers */
   img { max-width: 100%; height: auto; display: block; }
 
-  .home-hero { padding: 44px 5% 60px; min-height: max(640px, calc(100svh - 76px)); }
+  .home-hero { padding: clamp(24px, 5vh, 60px) 4% clamp(54px, 7vh, 74px); min-height: max(640px, calc(100svh - 76px)); }
   .home-hero__headline { font-size: clamp(40px, 11vw, 90px); gap: 6px; }
-  .home-hero__satisfied { white-space: normal; text-align: center; transform: scaleX(1); font-size: clamp(40px, 16vw, 72px) !important; letter-spacing: .15em; }
-  .home-hero__signature { position: relative; text-align: center; }
-  .home-hero__in { position: relative; top: auto; left: auto; text-align: center; font-size: clamp(24px, 8vw, 40px); }
-  .home-hero__christ { white-space: normal; text-align: center; transform: scaleX(1); font-size: clamp(56px, 20vw, 90px) !important; letter-spacing: .12em; }
-  .home-hero__tagline { left: 20px; font-size: clamp(13px, 4vw, 20px); text-align: center; }
+  .home-hero__satisfied { transform: scaleX(var(--hero-title-scale)); font-size: clamp(62px, 18vw, 120px) !important; white-space: nowrap; letter-spacing: .15em; }
+  .home-hero__signature { position: relative; }
+  .home-hero__in { position: absolute; top: -.2em; left: 36%; color: #a94821; font: italic 700 clamp(32px, 7vw, 56px)/1 "Playfair Display", Georgia, serif; }
+  .home-hero__christ { transform: scaleX(var(--hero-christ-scale)); font-size: clamp(82px, 26vw, 150px) !important; white-space: nowrap; letter-spacing: .12em; }
+  .home-hero__tagline { left: clamp(24px, 16vw, 100px); text-align: left; font-size: clamp(15px, 3vw, 28px); }
   .home-hero__scroll { bottom: 26px; left: 18px; font-size: 17px; }
 
   .vibe-section { min-height: calc(118svh - 76px); padding: 44px 5%; }
@@ -2720,10 +2720,10 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 
   .home-hero { padding: clamp(24px, 5vh, 60px) 4% clamp(54px, 7vh, 74px); }
   .home-hero__eyebrow { font-size: clamp(24px, 5vw, 48px); letter-spacing: .1em; }
-  .home-hero__satisfied { white-space: normal; text-align: center; transform: scaleX(1); letter-spacing: .15em; }
-  .home-hero__christ { white-space: normal; text-align: center; transform: scaleX(1); letter-spacing: .12em; }
-  .home-hero__in { position: relative; top: auto; left: auto; text-align: center; letter-spacing: .1em; }
-  .home-hero__tagline { text-align: center; letter-spacing: .08em; }
+  .home-hero__satisfied { transform: scaleX(var(--hero-title-scale)); white-space: nowrap; letter-spacing: .15em; }
+  .home-hero__in { position: absolute; top: -.2em; left: 36%; color: #a94821; font: italic 700 clamp(32px, 7vw, 56px)/1 "Playfair Display", Georgia, serif; letter-spacing: .1em; }
+  .home-hero__christ { transform: scaleX(var(--hero-christ-scale)); white-space: nowrap; letter-spacing: .12em; }
+  .home-hero__tagline { left: clamp(24px, 16vw, 100px); text-align: left; letter-spacing: .08em; }
 
   .vibe-section { min-height: calc(118svh - 76px); padding: 40px 5%; }
   .vibe-card { border-radius: clamp(24px, 7vw, 40px); padding: 18px 4%; }
@@ -2781,10 +2781,10 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 
   .home-hero__headline { font-size: clamp(44px, 15vw, 72px); gap: 6px; }
   .home-hero__eyebrow { font-size: clamp(28px, 6vw, 56px); letter-spacing: .1em; }
-  .home-hero__satisfied { white-space: normal; text-align: center; transform: scaleX(1); letter-spacing: .15em; }
-  .home-hero__in { position: relative; top: auto; left: auto; text-align: center; letter-spacing: .1em; }
-  .home-hero__christ { white-space: normal; text-align: center; transform: scaleX(1); letter-spacing: .12em; }
-  .home-hero__tagline { text-align: center; letter-spacing: .08em; }
+  .home-hero__satisfied { transform: scaleX(var(--hero-title-scale)); white-space: nowrap; letter-spacing: .15em; }
+  .home-hero__in { position: absolute; top: -.2em; left: 36%; color: #a94821; font: italic 700 clamp(32px, 7vw, 56px)/1 "Playfair Display", Georgia, serif; letter-spacing: .1em; }
+  .home-hero__christ { transform: scaleX(var(--hero-christ-scale)); white-space: nowrap; letter-spacing: .12em; }
+  .home-hero__tagline { left: clamp(24px, 16vw, 100px); text-align: left; letter-spacing: .08em; }
 
   .spotlight__image { height: min(92vw, 220px); }
   .spotlight__sticker { width: 52px; height: 52px; font-size: 8px; }
@@ -2811,10 +2811,10 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 
   .home-hero { padding: clamp(24px, 5vh, 60px) 4% clamp(54px, 7vh, 74px); }
   .home-hero__eyebrow { font-size: clamp(22px, 5vw, 44px); letter-spacing: .1em; }
-  .home-hero__satisfied { white-space: normal; text-align: center; transform: scaleX(1); letter-spacing: .15em; }
-  .home-hero__in { position: relative; top: auto; left: auto; text-align: center; letter-spacing: .1em; }
-  .home-hero__christ { white-space: normal; text-align: center; transform: scaleX(1); letter-spacing: .12em; }
-  .home-hero__tagline { text-align: center; letter-spacing: .08em; }
+  .home-hero__satisfied { transform: scaleX(var(--hero-title-scale)); white-space: nowrap; letter-spacing: .15em; }
+  .home-hero__in { position: absolute; top: -.2em; left: 36%; color: #a94821; font: italic 700 clamp(32px, 7vw, 56px)/1 "Playfair Display", Georgia, serif; letter-spacing: .1em; }
+  .home-hero__christ { transform: scaleX(var(--hero-christ-scale)); white-space: nowrap; letter-spacing: .12em; }
+  .home-hero__tagline { left: clamp(24px, 16vw, 100px); text-align: left; letter-spacing: .08em; }
 
   .spotlight__image { height: min(94vw, 200px); }
   .spotlight__copy h2 { font-size: clamp(28px, 11vw, 36px); }
