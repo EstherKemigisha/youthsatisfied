@@ -117,7 +117,6 @@ img { display: block; max-width: 100%; }
   color: var(--header-text); backdrop-filter: blur(14px);
   transition: border-color 240ms ease;
 }
-:root[data-theme="light"] .site-header { position: static; }
 .brand { display: inline-flex; align-items: center; gap: 9px; flex-shrink: 0; }
 .brand__seal {
   display: block; width: 48px; height: 48px; flex: 0 0 48px; object-fit: contain;
