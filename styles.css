@@ -1186,7 +1186,6 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 .story-footer span { font-size: 10px; letter-spacing: .12em; }
 .story-footer__brand { display: inline-flex; flex: 0 0 auto; align-items: center; }
 .story-footer__logo { display: block; width: 78px; height: auto; object-fit: contain; }
-:root[data-theme="light"] .story-footer__logo { filter: brightness(0) invert(1); }
 :root[data-theme="light"] .footer,
 :root[data-theme="light"] .story-footer { background: #000; color: #fff; }
 :root[data-theme="dark"] .footer,
