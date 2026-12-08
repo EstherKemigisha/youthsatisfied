@@ -11,27 +11,35 @@ export function initializeGivingMethods(): void {
   const form = document.querySelector<HTMLFormElement>("[data-giving-form]");
   if (!form) throw new Error("The giving form is missing.");
 
-  const methodSelect = form.querySelector<HTMLSelectElement>("[data-giving-method]");
   const instructions = form.querySelector<HTMLElement>("[data-giving-instructions]");
   const message = form.querySelector<HTMLElement>("[data-giving-message]");
-  if (!methodSelect || !instructions || !message) {
-    throw new Error("The giving form is missing its method, instructions, or status message.");
+  if (!instructions || !message) {
+    throw new Error("The giving form is missing its instructions or status message.");
   }
 
-  const selectedMethod = methodSelect;
+  const radioButtons = form.querySelectorAll<HTMLInputElement>('input[name="method"]');
   const instructionText = instructions;
   const formMessage = message;
+
+  function getSelectedMethod(): string {
+    const checked = form.querySelector<HTMLInputElement>('input[name="method"]:checked');
+    return checked ? checked.value : "";
+  }
+
   function updateInstructions(): void {
-    const instruction = givingInstructions[selectedMethod.value];
+    const instruction = givingInstructions[getSelectedMethod()];
     if (!instruction) throw new Error("The selected giving method has no instructions.");
     instructionText.textContent = instruction;
   }
 
-  updateInstructions();
-  selectedMethod.addEventListener("change", () => {
-    updateInstructions();
-    formMessage.textContent = "";
+  radioButtons.forEach((radio) => {
+    radio.addEventListener("change", () => {
+      updateInstructions();
+      formMessage.textContent = "";
+    });
   });
+
+  updateInstructions();
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     updateInstructions();

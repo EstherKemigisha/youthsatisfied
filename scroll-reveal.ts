@@ -48,7 +48,7 @@ export function initializeScrollReveals(): void {
         const delay = siblingIndex < 0 ? 0 : Math.min(siblingIndex, 8) * 100;
 
         let cardSide = "";
-        if (element.matches(".what-we-do-card, .offer-card, .story-card, .home-event-card, .shop-product, .playlist-card, .book-club-step, .book-club-next-book, .event-slide, main > section, .section-heading, .vibe-card, .story-hero__content, .essentials-hero__copy, .interviews-hero__copy, .book-club-hero__copy, .home-hero__content")) {
+        if (element.matches(".what-we-do-card, .offer-card, .story-card, .home-event-card, .shop-product, .playlist-card, .book-club-step, .book-club-next-book, .event-slide, main > section, .section-heading, .vibe-card, .vibe-card__image, .interview-card, .essentials-product, .book-club-feature__book, .book-club-current-read, .book-club-next-book__cover, .story-hero__content, .essentials-hero__copy, .interviews-hero__copy, .book-club-hero__copy, .home-hero__content")) {
           cardSide = siblingIndex % 2 === 0 ? "from-left" : "from-right";
         }
 
