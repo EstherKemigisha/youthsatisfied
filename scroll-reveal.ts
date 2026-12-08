@@ -17,7 +17,7 @@ export function initializeScrollReveals(): void {
 
     if (elements.length > 0) {
       const observer = new IntersectionObserver(
-        (entries, currentObserver) => {
+        (entries, _currentObserver) => {
           entries.forEach((entry) => {
             if (entry.isIntersecting) {
               entry.target.classList.add("is-visible");

@@ -1411,6 +1411,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   overflow-wrap: break-word;
   animation: story-hero-enter 750ms 350ms both;
 }
+.story-hero__story-belongs { margin-top: 10px; color: #fff; font: 500 clamp(14px, 3vw, 20px)/1.4 "Montserrat", sans-serif; letter-spacing: .02em; animation: story-hero-enter 750ms 500ms both; }
 .story-hero__scroll {
   position: absolute;
   z-index: 2;
