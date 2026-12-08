@@ -605,7 +605,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
 .footer__back-top { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid rgba(255,255,255,.4); border-radius: 50%; color: var(--orange); }
 .footer__bottom { display: flex; justify-content: space-between; gap: 15px; padding: 15px 0; border-top: 1px solid rgba(255,255,255,.18); color: #c9c9c9; font-size: 8px; font-weight: 600; letter-spacing: .1em; }
 
-.reveal { opacity: 1; transform: none; transition: none; }
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 650ms ease var(--reveal-delay, 0ms), transform 650ms ease var(--reveal-delay, 0ms); }
 .reveal.is-visible { opacity: 1; transform: none; }
 .reveal--fade { transform: none; }
 .reveal--gentle { transform: translateY(10px); }
