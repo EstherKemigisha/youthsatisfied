@@ -30,7 +30,7 @@ export function initializeScrollReveals(): void {
       elements.forEach((element) => {
         const revealKind = element.matches(".giving")
           ? "fade"
-          : element.matches(".vibe-eyebrow, .vibe-title, .vibe-card__content, .story-carousel__top")
+          : element.matches(".vibe-eyebrow, .vibe-title, .vibe-card__content, .story-carousel__top, .section-heading, .story-hero__content, .essentials-hero__copy, .interviews-hero__copy, .book-club-hero__copy, .home-hero__content")
             ? "gentle"
             : element.matches(".vibe-card__image, .story-carousel__slide")
               ? "from-side"
@@ -38,15 +38,17 @@ export function initializeScrollReveals(): void {
                 ? "from-side"
               : element.matches(".book-club-feature__book, .book-club-current-read, .book-club-next-book__cover")
                 ? "shelf"
-                : "";
+                : element.matches("main > section")
+                  ? "from-side"
+                  : "";
 
-        const staggerSelector = ".offer-card, .interview-card, .playlist-card, .what-we-do-card, .essentials-product, .book-club-feature__book, .book-club-current-read, .book-club-next-book__cover, .home-event-card, .event-slide";
+        const staggerSelector = ".offer-card, .interview-card, .playlist-card, .what-we-do-card, .essentials-product, .book-club-feature__book, .book-club-current-read, .book-club-next-book__cover, .home-event-card, .event-slide, main > section, .section-heading, .vibe-card, .story-card, .shop-product";
         const staggeredSiblings = Array.from(element.parentElement?.children ?? []).filter((sibling) => sibling.matches(staggerSelector));
         const siblingIndex = staggeredSiblings.indexOf(element);
-        const delay = siblingIndex < 0 ? 0 : Math.min(siblingIndex, 5) * 100;
+        const delay = siblingIndex < 0 ? 0 : Math.min(siblingIndex, 8) * 100;
 
         let cardSide = "";
-        if (element.matches(".what-we-do-card, .offer-card, .story-card, .home-event-card, .shop-product, .playlist-card, .book-club-step, .book-club-next-book, .event-slide")) {
+        if (element.matches(".what-we-do-card, .offer-card, .story-card, .home-event-card, .shop-product, .playlist-card, .book-club-step, .book-club-next-book, .event-slide, main > section, .section-heading, .vibe-card, .story-hero__content, .essentials-hero__copy, .interviews-hero__copy, .book-club-hero__copy, .home-hero__content")) {
           cardSide = siblingIndex % 2 === 0 ? "from-left" : "from-right";
         }
 
