@@ -1305,7 +1305,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   --hero-christ-scale: 1;
   display: block;
   color: #fff;
-  font: 400 clamp(48px, min(16vw, 20vh), 180px)/.86 "Lobster", "Allura", cursive;
+  font: 400 clamp(36px, min(12vw, 16vh), 120px)/.86 "Lobster", "Allura", cursive;
   letter-spacing: -.035em;
   transform: scaleX(var(--hero-christ-scale));
   white-space: nowrap;
