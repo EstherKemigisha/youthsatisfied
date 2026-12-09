@@ -300,6 +300,19 @@
     </footer>
 
     <script type="module" src="./script.ts"></script>
+    <script>
+      (function () {
+        var btn = document.querySelector('.menu-toggle');
+        var nav = document.querySelector('#primary-nav');
+        if (!btn || !nav) return;
+        btn.addEventListener('click', function () {
+          var open = nav.style.display === 'flex';
+          nav.style.display = open ? 'none' : 'flex';
+          nav.style.flexDirection = 'column';
+          btn.setAttribute('aria-expanded', String(!open));
+        });
+      })();
+    </script>
   </body>
 </html>
 

@@ -126,7 +126,8 @@ img { display: block; max-width: 100%; }
   color: var(--header-text); font: 800 20px/.98 "Montserrat", sans-serif; letter-spacing: .015em;
 }
 .brand__full { color: var(--header-muted); font-size: 8px; font-weight: 800; line-height: 1.5; letter-spacing: .18em; }
-.navigation { display: flex; gap: clamp(12px, 2vw, 28px); align-items: center; }
+.navigation { display: none; gap: clamp(12px, 2vw, 28px); align-items: center; }
+.navigation.is-open { display: flex; }
 .navigation a {
   position: relative;
   color: var(--header-muted);
@@ -181,7 +182,8 @@ img { display: block; max-width: 100%; }
 .button--dark:hover { background: var(--brand-gold); color: var(--brand-gold-ink); }
 .home-page .button--dark:hover { background: var(--orange-deep); color: #fffaf0; }
 .button--light { background: #fff5e3; color: #393044; }
-.menu-toggle { display: none; }
+.menu-toggle {
+  display: flex; }
 
 .hero {
   position: relative; display: grid; min-height: max(720px, calc(100vh - 78px)); min-height: max(720px, calc(100svh - 78px));
@@ -1255,7 +1257,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("../images/landing.jpeg");
+  background-image: url("/images/landing.jpeg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -1303,7 +1305,7 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   --hero-christ-scale: 1;
   display: block;
   color: #fff;
-  font: 400 clamp(62px, min(20vw, 24vh), 240px)/.86 "Lobster", "Allura", cursive;
+  font: 400 clamp(48px, min(16vw, 20vh), 180px)/.86 "Lobster", "Allura", cursive;
   letter-spacing: -.035em;
   transform: scaleX(var(--hero-christ-scale));
   white-space: nowrap;
@@ -2415,8 +2417,8 @@ h1, h2, h3 { font-family: "Montserrat", sans-serif; }
   .site-header .navigation.is-open { display: flex !important; overflow-y: auto; max-height: calc(100vh - 72px); }
   .site-header .navigation a { padding: 11px 0; border-bottom: 1px solid var(--header-line); }
   .site-header .navigation a:last-child { border: 0; }
-  .site-header .navigation.navigation { display: none; }
-  .site-header .navigation.navigation.is-open { display: flex; }
+  .site-header .navigation { display: none; }
+  .site-header .navigation.is-open { display: flex !important; }
   .header-actions { order: 2; display: flex; flex: 0 0 auto; align-items: center; gap: 0; margin-left: auto; }
   .site-header .menu-toggle { order: 2; flex: 0 0 auto; margin-left: 0; border: none; border-radius: 0; background: none; }
   .site-header .brand { order: 0; flex: 0 0 auto; }
